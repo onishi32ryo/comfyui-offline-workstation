@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "archives": [
+    {
+      "name": "01_ComfyUI_Original_Downloads.zip",
+      "sizeBytes": 19726915834,
+      "sha256": "c37795746cc81f4618cd5763da94528a47d233eb1dc733f6d8ccab81496b6cd2",
+      "parts": [
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part001",
+          "sizeBytes": 1992294400,
+          "sha256": "141190dfdc427bae54f1cd3c4263234c4a576613534d62aa047978a386161638"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part002",
+          "sizeBytes": 1992294400,
+          "sha256": "5c9d79be420347b8e8f7c493ce3fd11f42e48ec3fd05282a4bba396585b6cc2b"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part003",
+          "sizeBytes": 1992294400,
+          "sha256": "73faa9819d3a956c4c13c82bc8d47851391331b48cb74688457f0168192bcc95"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part004",
+          "sizeBytes": 1992294400,
+          "sha256": "888886766c9884b2fdf8403a4a4ab63c523ec6e1aaf9ea0290142ba6d09d7216"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part005",
+          "sizeBytes": 1992294400,
+          "sha256": "dcffc40c1ab3e608351b0182a56301f247e48dcf8df3451282c312c3492bc604"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part006",
+          "sizeBytes": 1992294400,
+          "sha256": "e3fdf031577fada0c193c212c85cdb8d646174d4bd033fc8ce4548ad8b646c1a"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part007",
+          "sizeBytes": 1992294400,
+          "sha256": "1a63b7d47c48eba77eb41061cc3817381f0c149cb9c2b8d3a38b9dac94ecf71c"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part008",
+          "sizeBytes": 1992294400,
+          "sha256": "ae4be1d6350a43d7ac638445da2463f8d3dd296cd9a5bf2446b26950c0d59349"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part009",
+          "sizeBytes": 1992294400,
+          "sha256": "679d881e19b080368620c6264c504646b392d530b2b6c871310b6da751b422b2"
+        },
+        {
+          "name": "01_ComfyUI_Original_Downloads.zip.part010",
+          "sizeBytes": 1796266234,
+          "sha256": "fe9feb7b10172b051d97c68234ae756247b40b44a6b6fc18f6552f7a4d6fe0a4"
+        }
+      ]
+    },
+    {
+      "name": "02_ComfyUI_Ready_To_Run.zip",
+      "sizeBytes": 21713691788,
+      "sha256": "4cc2b7a70f946d067898e31490f33e0d22d00828384adafe398677207ceb1923",
+      "parts": [
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part001",
+          "sizeBytes": 1992294400,
+          "sha256": "c584d66201faa6b07924fc121561371955123125c888372c3101e325be238fb3"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part002",
+          "sizeBytes": 1992294400,
+          "sha256": "f7f5b747c40aba4fa49fad8be28bd1bd028332693d68d3565aaac8350a387cd5"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part003",
+          "sizeBytes": 1992294400,
+          "sha256": "046c2f5a0af79cff3e8f0677901b02c294affade7799cffbd6317e88536ab09b"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part004",
+          "sizeBytes": 1992294400,
+          "sha256": "164b62005cbfdeb7c63b4f03394a21d0590d89ca0e7ad3971c0168e76cbd7852"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part005",
+          "sizeBytes": 1992294400,
+          "sha256": "cbc972aa9df486e336be6e2f11fecf01e6b6a8f8eb2d20a78b4456e5f74efade"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part006",
+          "sizeBytes": 1992294400,
+          "sha256": "f59483e3dca4a8ee7fdb91a36db23613ecff1e5b1a8d5f94764f75f34ff38941"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part007",
+          "sizeBytes": 1992294400,
+          "sha256": "83eff44930fbf9af6f5eb457e6c01ab393d75a92f09e9e577d07b659501a7992"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part008",
+          "sizeBytes": 1992294400,
+          "sha256": "d6d678fe3e717e490f0170251c9e85825d52cf6bd8f50c661f42e147c118da59"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part009",
+          "sizeBytes": 1992294400,
+          "sha256": "481d687b709953b2dff4e223407a08537c250048ff27dfc4e721b1b3e70c1c61"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part010",
+          "sizeBytes": 1992294400,
+          "sha256": "0fd96e88eb223f659b986e45eb50fe164b1de6252cbd152d52e15407364c61ef"
+        },
+        {
+          "name": "02_ComfyUI_Ready_To_Run.zip.part011",
+          "sizeBytes": 1790747788,
+          "sha256": "9517e89eb244d23d6f69ebbc39762e94626305c7ef90ab992035580c9fdc1653"
+        }
+      ]
+    },
+    {
+      "name": "03_Offline_System_Prerequisites.zip",
+      "sizeBytes": 20530453,
+      "sha256": "05582aac9c6a068676db93793706b29a913e9e9d6ea2f553f5405acef6cb58d0",
+      "parts": [
+        {
+          "name": "03_Offline_System_Prerequisites.zip",
+          "sizeBytes": 20530453,
+          "sha256": "05582aac9c6a068676db93793706b29a913e9e9d6ea2f553f5405acef6cb58d0"
+        }
+      ]
+    },
+    {
+      "name": "04_Validation_and_Documentation.zip",
+      "sizeBytes": 28354576,
+      "sha256": "d0e0734d159c56c9cb99b64383bb0d47b794fe842d8a7222ad254d6e157e4128",
+      "parts": [
+        {
+          "name": "04_Validation_and_Documentation.zip",
+          "sizeBytes": 28354576,
+          "sha256": "d0e0734d159c56c9cb99b64383bb0d47b794fe842d8a7222ad254d6e157e4128"
+        }
+      ]
+    }
+  ]
+}

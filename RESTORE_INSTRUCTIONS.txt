@@ -1,0 +1,49 @@
+RESTORE THE ORIGINAL COMFYUI ZIP ARCHIVES
+==========================================
+
+1. Sign in to GitHub and open this private repository's Releases page.
+   Download the assets from the release, not GitHub's automatic
+   "Source code (zip)" / "Source code (tar.gz)" archives.
+
+   For all four ZIPs, download every numbered .partNNN file and both
+   unsplit ZIPs. For just the standalone application, download all 11
+   02_ComfyUI_Ready_To_Run.zip.partNNN files. Also download ZIP 03 if
+   you need 7-Zip or the Visual C++ x64 installer.
+
+2. Save the downloads, Restore_Archives.ps1, release-assets.json and
+   SHA256SUMS.txt in the same folder on NTFS or exFAT. Do not rename the
+   parts. FAT32 cannot hold the restored large ZIPs. Allow about 42 GB
+   additional free space to restore all four ZIPs, or about 22 GB for
+   ZIP 02 alone, plus room for extraction.
+
+3. In Windows PowerShell, open that folder and run:
+
+     .\Restore_Archives.ps1
+
+   To restore only the standalone application:
+
+     .\Restore_Archives.ps1 -Archive '02_ComfyUI_Ready_To_Run.zip'
+
+   If your normal PowerShell policy blocks a file marked as downloaded,
+   inspect the script and, if you trust it, unblock just that copy:
+
+     Unblock-File -LiteralPath .\Restore_Archives.ps1
+
+   No administrator rights, internet access, Python or third-party
+   merge utility are required to restore the ZIPs.
+
+4. The restored ZIPs are in Restored\ by default. The script concatenates
+   the raw bytes in manifest order, checks every piece and checks that
+   the resulting ZIP matches the original SHA-256. It will not overwrite
+   an existing archive. If a part fails, download that part again.
+   To check the parts and original SHA-256 without writing restored ZIPs:
+
+     .\Restore_Archives.ps1 -VerifyOnly
+
+5. Follow README_FIRST.txt. Use a ZIP64-capable tool such as 7-Zip to
+   extract the restored 02_ComfyUI_Ready_To_Run.zip, not the individual
+   numbered parts. Never extract over an unrelated or active install.
+
+Optional: the script accepts -DownloadDirectory and -OutputDirectory
+to read inputs and write restored ZIPs in separate locations. Keep the
+manifest and checksum list next to the script in either case.
