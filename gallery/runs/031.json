@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 31,
+    "kind": "sd15",
+    "title": "Lightweight: Mountain panorama",
+    "prompt": "alpine lake at sunrise with layers of mountain silhouettes, wide landscape photograph",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2850
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "13ef19ea-bc2e-4ca5-8d8f-538e905c7174",
+  "duration_seconds": 1.93,
+  "sha256": "3eada7a942645505d4b99bc8f69e354d0a36bd414ffbe8d0c81ff244f0e30269",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 15,
+    "kind": "sdxl",
+    "title": "Paper-cut fox",
+    "prompt": "orange fox in a forest clearing, layered paper-cut illustration, tactile paper edges",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1856
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "095fd294-26fa-4519-a5a5-3d1310595dfd",
+  "duration_seconds": 3.835,
+  "sha256": "9c09b6ae60a267cd09ae25fb6ae4f7bd46185b9acfd6f0fde9f5e4d826e512ab",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 17,
+    "kind": "sdxl",
+    "title": "Ink city",
+    "prompt": "black ink wash city skyline in the rain, expressive brush strokes, textured white paper",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1858
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "48087013-1f19-4a34-aecd-b2a270eb5bd8",
+  "duration_seconds": 3.782,
+  "sha256": "7c12b3262c8b10512cd9b80ec134edc5d984c1399046279c33b698715beefbf5",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

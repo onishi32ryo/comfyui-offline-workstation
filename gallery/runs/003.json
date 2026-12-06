@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 3,
+    "kind": "sdxl",
+    "title": "Fragrance bottle",
+    "prompt": "an unbranded amber perfume bottle on ivory limestone, soft reflection, premium product photograph",
+    "size": [
+      768,
+      1152
+    ],
+    "seed": 1844
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "2a28291c-3aee-4f58-8a41-6d755729adbf",
+  "duration_seconds": 3.801,
+  "sha256": "857ff2f0898bbbbf816db99639418e7a26d24f267e2a98bd075bf0b2440127da",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

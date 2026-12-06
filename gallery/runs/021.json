@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 21,
+    "kind": "sdxl",
+    "title": "Abstract pigment",
+    "prompt": "abstract swirls of cobalt and saffron pigment in clear water, high-speed macro photograph",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1862
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "74515765-0e7c-4ea1-8e6e-e316c20c39f7",
+  "duration_seconds": 3.837,
+  "sha256": "c85f652409edb9f476129236061c78c9eb6106a5e1595751655bfec8cfbef2d4",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

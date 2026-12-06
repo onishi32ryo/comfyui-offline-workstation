@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 67,
+    "kind": "inpaint",
+    "title": "Mug background: Seafoam studio",
+    "prompt": "matte seafoam studio tabletop, diffuse lighting, subtle soft shadows, background only, no extra objects",
+    "mockup": "mug",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "3776683b-9efa-43e8-8130-7e90e4d69403",
+  "duration_seconds": 3.798,
+  "sha256": "47b1c57be51e6073761afb20273e3bca366bcc3ca23b34a17eedbe9c3222778b",
+  "input": "gallery_demo_mug_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

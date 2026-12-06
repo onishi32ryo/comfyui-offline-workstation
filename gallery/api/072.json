@@ -1,0 +1,136 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "gallery_demo_bottle_mask.png"
+    }
+  },
+  "2": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "VAEEncodeForInpaint",
+    "inputs": {
+      "pixels": [
+        "1",
+        0
+      ],
+      "vae": [
+        "2",
+        2
+      ],
+      "mask": [
+        "1",
+        1
+      ],
+      "grow_mask_by": 6
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": [
+        "2",
+        1
+      ],
+      "text_g": "cream travertine surface, subtle pores, soft daylight, background only, no extra objects",
+      "text_l": "cream travertine surface, subtle pores, soft daylight, background only, no extra objects",
+      "width": 768,
+      "height": 768,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 768
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": [
+        "2",
+        1
+      ],
+      "text_g": "blurry, distorted, low quality, watermark, duplicate objects, unintended text",
+      "text_l": "blurry, distorted, low quality, watermark, duplicate objects, unintended text",
+      "width": 768,
+      "height": 768,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 768
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "latent_image": [
+        "3",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "steps": 20,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "seed": 4922,
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "2",
+        2
+      ]
+    }
+  },
+  "8": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "1",
+        0
+      ],
+      "source": [
+        "7",
+        0
+      ],
+      "mask": [
+        "1",
+        1
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "gallery_072"
+    }
+  }
+}

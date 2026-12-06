@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 34,
+    "kind": "sd15",
+    "title": "Lightweight: Greenhouse corridor",
+    "prompt": "symmetrical glass greenhouse corridor full of ferns, dappled sun, detailed botanical photography",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2853
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "f91f815a-9996-4428-be92-78eed4593a0d",
+  "duration_seconds": 1.896,
+  "sha256": "78e632b2cd31c7776b2fe163c25f3e60e9a258f61c9bf489ba21bbf3a2aa486f",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 25,
+    "kind": "sd15",
+    "title": "Lightweight: Fragrance bottle",
+    "prompt": "an unbranded amber perfume bottle on ivory limestone, soft reflection, premium product photograph",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2844
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "65f6dda3-3761-412e-b8f9-51dd288a3c6b",
+  "duration_seconds": 4.359,
+  "sha256": "efdfd0f47d65c31fcce66625d3183e4044dbf476d225524bd39a2480fce1eee0",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 74,
+    "kind": "inpaint",
+    "title": "Bottle background: Blue tile",
+    "prompt": "muted pale blue ceramic tiles with neat grout, soft daylight from upper left, background only, no extra objects",
+    "mockup": "bottle",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "492c98e4-e2d2-497f-b970-6af919a6a8d9",
+  "duration_seconds": 3.852,
+  "sha256": "2421a2528f19826e6bb0a9e1da234cbbedb19be138c6983c84c1ab9646b89ce4",
+  "input": "gallery_demo_bottle_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

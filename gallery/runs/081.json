@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 81,
+    "kind": "outpaint",
+    "title": "Expand the forest frame",
+    "prompt": "misty evergreen forest with forest floor, continue the original scene",
+    "source": 33,
+    "pad": [
+      96,
+      96,
+      96,
+      96
+    ],
+    "seed": 5848,
+    "size": [
+      704,
+      704
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "5f5d6487-301e-430e-8fd8-00b631ac91f6",
+  "duration_seconds": 3.163,
+  "sha256": "f8e1bc2a1e3b0a0a2504af1b43b5b57e97f909b3d38a6ee2e77ffa1dc7e1cb53",
+  "input": "gallery_source_033.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

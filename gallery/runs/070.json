@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 70,
+    "kind": "inpaint",
+    "title": "Mug background: Dark kitchen",
+    "prompt": "dark graphite kitchen counter with fine stone texture, upper-left lighting, background only, no extra objects",
+    "mockup": "mug",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e2b2e1fd-d88d-4584-a5f6-6326d27dcc7a",
+  "duration_seconds": 3.2,
+  "sha256": "dc786164f2a9da980c165a284ebe48c551c8983d9c9b494f86dbfe4df616de47",
+  "input": "gallery_demo_mug_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

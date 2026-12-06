@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 64,
+    "kind": "inpaint",
+    "title": "Same watch: Blush paper",
+    "prompt": "smooth muted blush pink studio paper, gradual upper-left light and soft shadow, background only, no extra objects",
+    "mockup": "watch",
+    "seed": 4842,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "4e38e26e-63a4-46ac-8e69-207f90e80694",
+  "duration_seconds": 3.182,
+  "sha256": "ee45a5803a3b463acc45ae4421dbf0b24ac55d9951ddbc69a7ccfb8d25b62381",
+  "input": "gallery_demo_watch_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

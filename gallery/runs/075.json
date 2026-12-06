@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 75,
+    "kind": "outpaint",
+    "title": "Widen the studio",
+    "prompt": "modern creative studio, continue the oak and glass interior and window light",
+    "source": 29,
+    "pad": [
+      128,
+      0,
+      128,
+      0
+    ],
+    "seed": 5842,
+    "size": [
+      768,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "65ca9016-2170-4f33-9a76-fa221e0e3c82",
+  "duration_seconds": 5.016,
+  "sha256": "48f423bead63b0299cc0545b448809614c9e2b861f7053270368b527a568582f",
+  "input": "gallery_source_029.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

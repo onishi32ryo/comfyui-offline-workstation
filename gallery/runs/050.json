@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 50,
+    "kind": "img2img",
+    "title": "Ramen as sketch - denoise 0.65",
+    "prompt": "a ramen bowl, fine ink and watercolor food illustration, creamy off-white paper",
+    "source": 35,
+    "denoise": 0.65,
+    "seed": 3847,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "f49839cb-41fe-4aa1-88fb-60c0d1865068",
+  "duration_seconds": 1.936,
+  "sha256": "c1521ccfbfb6fa8591bbb9b431bb334e988f8bbc56ff4982b2093eeaddd51a3b",
+  "input": "gallery_source_035.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

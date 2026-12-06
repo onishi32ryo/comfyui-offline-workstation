@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 51,
+    "kind": "img2img",
+    "title": "Fox as felt sculpture - denoise 0.30",
+    "prompt": "an orange fox in a forest, handmade felt miniature with stitched edges",
+    "source": 37,
+    "denoise": 0.3,
+    "seed": 3848,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "6a7f8da7-06ff-4a67-a181-bd63efe9e00e",
+  "duration_seconds": 1.915,
+  "sha256": "553537de8d7b50fc5163cdeb3b46a3b8dd08a507a08a9e8ca73e19360b0fad8c",
+  "input": "gallery_source_037.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

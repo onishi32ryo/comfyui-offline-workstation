@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 88,
+    "kind": "upscale",
+    "title": "4x upscale: Trail shoe",
+    "prompt": null,
+    "source": 26,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "4c88e550-5630-4d05-96c4-8d09fab4bcaf",
+  "duration_seconds": 1.398,
+  "sha256": "6b4905d7bbf594e0292cbaf5c12697ebf5482f3db2500d370bc7ceedaa006ffc",
+  "input": "gallery_source_026.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

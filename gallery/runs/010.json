@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 10,
+    "kind": "sdxl",
+    "title": "Desert observatory",
+    "prompt": "small observatory on a red desert ridge, starry night, wide cinematic composition",
+    "size": [
+      1152,
+      768
+    ],
+    "seed": 1851
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "f1896319-6a27-4ad8-92f5-ebb12ff990a6",
+  "duration_seconds": 3.758,
+  "sha256": "d0f0ba62ee2a026af36856c68510a5d3eb9bd8f6342cccd11373f8f02a1ba11c",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

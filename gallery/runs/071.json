@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 71,
+    "kind": "inpaint",
+    "title": "Bottle background: Silver surface",
+    "prompt": "cool silver-gray studio sweep, understated diffuse highlights, background only, no extra objects",
+    "mockup": "bottle",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "ecf60096-c123-4931-890b-754a2ff30bce",
+  "duration_seconds": 3.819,
+  "sha256": "b62092d4ff92e924b4c0a851f42e69344cb5784b9a4edbccbe741e17bf5eb531",
+  "input": "gallery_demo_bottle_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

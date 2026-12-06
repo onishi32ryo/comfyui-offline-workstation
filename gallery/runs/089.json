@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 89,
+    "kind": "upscale",
+    "title": "4x upscale: Creative studio",
+    "prompt": null,
+    "source": 29,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "815b25de-7a4f-4b64-9f4f-7f5e3fe7b4ca",
+  "duration_seconds": 1.415,
+  "sha256": "0a0aaa2eb51add2b80cce4a505b4038252d7e7f24bcb270eccc42ce8fb5db41b",
+  "input": "gallery_source_029.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

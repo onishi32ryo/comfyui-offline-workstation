@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 76,
+    "kind": "outpaint",
+    "title": "Raise the studio ceiling",
+    "prompt": "modern studio with a tall white ceiling, continue the original walls",
+    "source": 29,
+    "pad": [
+      0,
+      192,
+      0,
+      0
+    ],
+    "seed": 5843,
+    "size": [
+      512,
+      704
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "334c7f63-df41-44d6-a69d-c0062d674478",
+  "duration_seconds": 1.919,
+  "sha256": "6ebece5a6c8625514806888014876fc9d5e6b6ec99c1f9ef3d4de136a1948a9f",
+  "input": "gallery_source_029.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

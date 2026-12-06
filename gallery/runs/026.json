@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 26,
+    "kind": "sd15",
+    "title": "Lightweight: Trail shoe",
+    "prompt": "a single green trail running shoe on dark basalt, clean catalogue photograph",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2845
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "f54d9eef-f32d-4ce3-abdc-3b7df0532efd",
+  "duration_seconds": 1.947,
+  "sha256": "a797cb85b6358ddf3912bb916328e809ff99c3887a496796f5f12b7e7f20666f",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 2,
+    "kind": "sdxl",
+    "title": "Ceramic mug",
+    "prompt": "an unbranded blue ceramic mug with a loop handle, on a light oak table, soft window light",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1843
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "80ddfb40-7919-4d73-ba9e-f1e29deb50fd",
+  "duration_seconds": 3.83,
+  "sha256": "4011efa0d8cf291c6bf2b940bb97bffdb762224085a9a4615b3505e190255883",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

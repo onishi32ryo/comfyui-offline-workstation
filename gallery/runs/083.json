@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 83,
+    "kind": "outpaint",
+    "title": "Widen the market",
+    "prompt": "farmers market, continue the wood stall with produce baskets and soft light",
+    "source": 36,
+    "pad": [
+      128,
+      0,
+      128,
+      0
+    ],
+    "seed": 5850,
+    "size": [
+      768,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e115848d-27c8-4755-bbf5-d15d9064e9d5",
+  "duration_seconds": 2.101,
+  "sha256": "f33a768e508e031998eb62d7feaf752e934e8e8a21fc80578235f23d55ce2557",
+  "input": "gallery_source_036.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

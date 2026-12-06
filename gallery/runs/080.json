@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 80,
+    "kind": "outpaint",
+    "title": "Extend the desert right",
+    "prompt": "red desert at dusk, continue the ridge and sky",
+    "source": 32,
+    "pad": [
+      0,
+      0,
+      192,
+      0
+    ],
+    "seed": 5847,
+    "size": [
+      704,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "b1917678-1225-4f5f-8275-57dc9d335d69",
+  "duration_seconds": 1.949,
+  "sha256": "97d02c2997cba01413ebbb6d1d5802e94510c1018d87b4b9dfd74323ea5f4154",
+  "input": "gallery_source_032.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

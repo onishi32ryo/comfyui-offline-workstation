@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 38,
+    "kind": "sd15",
+    "title": "Lightweight: Retro travel poster",
+    "prompt": "geometric coastal cliffs and a lighthouse, 1930s travel poster, no lettering",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2857
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "a9f7d31b-b4d2-4dde-9ac8-7fb03981772d",
+  "duration_seconds": 1.906,
+  "sha256": "e60925594b3c9814ede7220d72e66ff2c6a25b192e0e2c7b4c8cbc4ecdb852cd",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

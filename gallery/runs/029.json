@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 29,
+    "kind": "sd15",
+    "title": "Lightweight: Creative studio",
+    "prompt": "modern minimalist creative studio, daylight, oak and glass, architectural interior photograph",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2848
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "12ff3647-9d84-4654-b368-e63354b61421",
+  "duration_seconds": 1.904,
+  "sha256": "ea9cce5e77bf9c6c63d85a8d9c624b8b2aabcf5c6973dc5334ca1082b9a80015",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

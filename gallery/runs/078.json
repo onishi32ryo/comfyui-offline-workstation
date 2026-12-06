@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 78,
+    "kind": "outpaint",
+    "title": "Widen the alpine lake",
+    "prompt": "continue the alpine lake, mountain silhouettes and reflected sunrise",
+    "source": 31,
+    "pad": [
+      128,
+      0,
+      128,
+      0
+    ],
+    "seed": 5845,
+    "size": [
+      768,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "8b2b40ad-ebc8-4c77-876b-c97eeb4d5f8e",
+  "duration_seconds": 2.079,
+  "sha256": "5e3d5f5a7fec616fcefe05220bd87905e7f123f2572b5f0ad32ad31a72e893e2",
+  "input": "gallery_source_031.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

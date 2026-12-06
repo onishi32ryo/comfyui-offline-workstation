@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 66,
+    "kind": "inpaint",
+    "title": "Same watch: Cream linen",
+    "prompt": "natural cream linen with fine subtle weave and soft daylight, background only, no extra objects",
+    "mockup": "watch",
+    "seed": 4842,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "59e28de2-8a75-438e-9d4e-c12fbd4dd786",
+  "duration_seconds": 3.199,
+  "sha256": "db9aa82f92801c55272ccf3a7f7bf9073dc3d166ae3ed6d10be956b34f8efd56",
+  "input": "gallery_demo_watch_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 79,
+    "kind": "outpaint",
+    "title": "Add space for sky",
+    "prompt": "pale dawn sky above an alpine lake, soft atmospheric clouds",
+    "source": 31,
+    "pad": [
+      0,
+      192,
+      0,
+      0
+    ],
+    "seed": 5846,
+    "size": [
+      512,
+      704
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "82abaef3-81d7-4f4d-b037-dfe88c8314a4",
+  "duration_seconds": 1.91,
+  "sha256": "2a0af45503c094091fb45f21fd28ff692d2703b35bbe05ae49d289650b2e9a55",
+  "input": "gallery_source_031.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

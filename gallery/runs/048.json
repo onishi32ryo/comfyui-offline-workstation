@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 48,
+    "kind": "img2img",
+    "title": "Cabin as gouache - denoise 0.65",
+    "prompt": "a forest cabin in mist, painted gouache travel illustration, muted greens",
+    "source": 33,
+    "denoise": 0.65,
+    "seed": 3846,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "5e732040-464e-4554-9a13-34b87111a3ce",
+  "duration_seconds": 2.162,
+  "sha256": "625db2c12a31bbe5ba1a3c5256adc7b712140868ec9fa1b5c29774c2e54eb2d5",
+  "input": "gallery_source_033.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

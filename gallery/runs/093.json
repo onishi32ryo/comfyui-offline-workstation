@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 93,
+    "kind": "refiner",
+    "title": "Base + refiner: Studio watch",
+    "prompt": "a single unbranded silver analog wristwatch on charcoal slate, studio macro photograph",
+    "source": null,
+    "compare": 1,
+    "seed": 1842,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "d8b1f793-85a4-4dd2-aeed-dfbcda2dfbb6",
+  "duration_seconds": 22.651,
+  "sha256": "e028cd417a447697f8843acd1a19f5b4121cfb4063eb12c4dd7ec939c26ebbeb",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

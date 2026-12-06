@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 44,
+    "kind": "img2img",
+    "title": "Creative studio at dusk - denoise 0.65",
+    "prompt": "the same modern studio at blue hour, interior pendant lights, warm wood",
+    "source": 29,
+    "denoise": 0.65,
+    "seed": 3844,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "2f44f306-4a1f-4123-803f-3529989c3625",
+  "duration_seconds": 1.942,
+  "sha256": "3f45d55ff4057a633f869a435c0f53c45670583bb36d5de42f731b4cfcb14db3",
+  "input": "gallery_source_029.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

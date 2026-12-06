@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 98,
+    "kind": "refiner",
+    "title": "Base + refiner: Ramen bowl",
+    "prompt": "overhead food photograph of ramen with scallions and soft-boiled egg in a dark bowl",
+    "source": null,
+    "compare": 13,
+    "seed": 1854,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "929ca5ef-4a9a-4ef0-910e-bddadeacbd16",
+  "duration_seconds": 3.797,
+  "sha256": "7f098857d22f85caf0d57afd39113d5fac4c194f76f4f9c3489315f72fd40a7f",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

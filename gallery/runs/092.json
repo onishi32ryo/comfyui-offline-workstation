@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 92,
+    "kind": "upscale",
+    "title": "4x upscale: Retro travel poster",
+    "prompt": null,
+    "source": 38,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "0a7ace8c-551a-4491-8dfd-ccde43e2055a",
+  "duration_seconds": 1.38,
+  "sha256": "f3dc176533ffb7fc930c51cb5add9acd64ddcf5fbca9cd591fef7cd8669af0a0",
+  "input": "gallery_source_038.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

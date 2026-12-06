@@ -12,6 +12,11 @@ The [export manifest](EXPORT_MANIFEST.md) records the verified artifact sizes
 and purposes. For the runnable application only, restore ZIP 02, with ZIP 03
 optional if you need the included prerequisites.
 
+New to ComfyUI? Start with [100 offline examples](gallery/README.md).
+Each includes the generated PNG, an importable workflow, and the prompt or
+input needed to rerun it. The watch examples demonstrate replacing the
+background without changing any protected pixels on the watch.
+
 This package was validated on the preparation VM. The destination Windows
 version, GPU, and driver still need checking. No destination GPU driver is
 bundled. License files and attribution are included in the exported archives.

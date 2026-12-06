@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 65,
+    "kind": "inpaint",
+    "title": "Same watch: Midnight blue gradient",
+    "prompt": "midnight blue to slate gradient seamless background, quiet premium studio lighting, background only, no extra objects",
+    "mockup": "watch",
+    "seed": 4842,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "bed2b055-1e28-4ebf-b426-95be6ba75873",
+  "duration_seconds": 3.803,
+  "sha256": "43a1d2ee585be47943905564f391020c2f7cf06d0d84c7e65bfba7ef416a47f1",
+  "input": "gallery_demo_watch_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

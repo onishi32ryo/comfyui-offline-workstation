@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 94,
+    "kind": "refiner",
+    "title": "Base + refiner: Ceramic mug",
+    "prompt": "an unbranded blue ceramic mug with a loop handle, on a light oak table, soft window light",
+    "source": null,
+    "compare": 2,
+    "seed": 1843,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "9cd63d59-317c-4a3b-b0a5-2b27814ac534",
+  "duration_seconds": 3.826,
+  "sha256": "c3a84f09eacc73fd425523222bf2864b9f58bf36f3276639f9d46114bc39c7eb",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

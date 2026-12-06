@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 53,
+    "kind": "img2img",
+    "title": "Coast as risograph - denoise 0.30",
+    "prompt": "coastal cliffs and lighthouse, two-color teal and vermilion risograph print, no lettering",
+    "source": 38,
+    "denoise": 0.3,
+    "seed": 3849,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "7d297000-2bff-4a6d-be7a-623e27a3c033",
+  "duration_seconds": 1.924,
+  "sha256": "35d32f40c5275f6de1597712ba314e16bbadf6b8bae9a648868c84d13b6794f3",
+  "input": "gallery_source_038.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

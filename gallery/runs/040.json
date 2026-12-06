@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 40,
+    "kind": "img2img",
+    "title": "Blue mug as watercolor - denoise 0.65",
+    "prompt": "a blue ceramic mug, airy watercolor illustration on rough paper",
+    "source": 24,
+    "denoise": 0.65,
+    "seed": 3842,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "4f89f44d-05bd-44f5-a97b-13c742335e48",
+  "duration_seconds": 1.935,
+  "sha256": "e94be82cc2d76e1cb550092807ae45bca20f7d4979b471d5272741a7266031fc",
+  "input": "gallery_source_024.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

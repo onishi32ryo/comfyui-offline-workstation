@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 82,
+    "kind": "outpaint",
+    "title": "Add greenhouse foreground",
+    "prompt": "continue the greenhouse corridor with fern leaves and stone floor",
+    "source": 34,
+    "pad": [
+      0,
+      0,
+      0,
+      160
+    ],
+    "seed": 5849,
+    "size": [
+      512,
+      672
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e06019c0-2ac7-4d84-9fc2-11399c2f26d7",
+  "duration_seconds": 1.932,
+  "sha256": "8b81f24924cc5b4b766c2f68c6e20ee2c436fd0d186bd92708adcaa87a8d976b",
+  "input": "gallery_source_034.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

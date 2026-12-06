@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 45,
+    "kind": "img2img",
+    "title": "Alpine lake in winter - denoise 0.30",
+    "prompt": "an alpine lake at winter sunrise, snow on the trees and mountains, pale ice blue palette",
+    "source": 31,
+    "denoise": 0.3,
+    "seed": 3845,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "3ae338c0-336c-49bf-94bc-71c740b1b088",
+  "duration_seconds": 1.903,
+  "sha256": "c0c2acbf8e1e3d568159ed038434c8f241c577c5963e00a11e46c28a886742f8",
+  "input": "gallery_source_031.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

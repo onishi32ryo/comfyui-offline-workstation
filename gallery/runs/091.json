@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 91,
+    "kind": "upscale",
+    "title": "4x upscale: Ramen bowl",
+    "prompt": null,
+    "source": 35,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "64aec0d2-92f4-426e-849e-25750738d2e5",
+  "duration_seconds": 1.396,
+  "sha256": "cc2f48ef90b6f06d2edb789630274d578bd98ef0d8d2b0e9951063f970917d2b",
+  "input": "gallery_source_035.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

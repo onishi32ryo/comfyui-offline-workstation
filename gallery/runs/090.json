@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 90,
+    "kind": "upscale",
+    "title": "4x upscale: Mountain panorama",
+    "prompt": null,
+    "source": 31,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "ab4aa652-d8ef-429f-89a9-b74b545d9496",
+  "duration_seconds": 1.38,
+  "sha256": "c2ffe7f2ee8ce1d2310f5ccb90a24920b353590e65a7d9060bbd948b61bcad2e",
+  "input": "gallery_source_031.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

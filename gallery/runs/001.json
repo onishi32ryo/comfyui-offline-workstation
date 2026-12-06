@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 1,
+    "kind": "sdxl",
+    "title": "Studio watch",
+    "prompt": "a single unbranded silver analog wristwatch on charcoal slate, studio macro photograph",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1842
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "8c701b9c-8560-4d67-8b15-185f2a8c4845",
+  "duration_seconds": 21.684,
+  "sha256": "89f74b936ba85455a6346d5f52bf7d4fd2505d2e5610b5509c652d160ecbae7d",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

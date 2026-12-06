@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 95,
+    "kind": "refiner",
+    "title": "Base + refiner: Fragrance bottle",
+    "prompt": "an unbranded amber perfume bottle on ivory limestone, soft reflection, premium product photograph",
+    "source": null,
+    "compare": 3,
+    "seed": 1844,
+    "size": [
+      768,
+      1152
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "118f433b-1036-4b64-8f36-47b3ecc76c0b",
+  "duration_seconds": 3.825,
+  "sha256": "6faecbba97b96007ae542340a490960c8cb71892d219f137785743029945aa15",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 84,
+    "kind": "outpaint",
+    "title": "Extend the coast",
+    "prompt": "graphic coastal travel poster, continue flat cliffs and waves, no letters",
+    "source": 38,
+    "pad": [
+      0,
+      0,
+      160,
+      96
+    ],
+    "seed": 5851,
+    "size": [
+      672,
+      608
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "41fd4430-1098-42d1-a308-98d39bf7e8d8",
+  "duration_seconds": 2.55,
+  "sha256": "4c31f1fdc4c10e5cfb4788c4c0f201cd8f1804876b683cec2a5f318e65b8706c",
+  "input": "gallery_source_038.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

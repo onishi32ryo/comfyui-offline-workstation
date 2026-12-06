@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 86,
+    "kind": "upscale",
+    "title": "4x upscale: Ceramic mug",
+    "prompt": null,
+    "source": 24,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "f9557600-a95e-4411-9b00-1c0642f3442b",
+  "duration_seconds": 1.397,
+  "sha256": "8805a9fcd38c35b86c89175c6903f3471dc40e569b95f97e54b3a283efd21ee7",
+  "input": "gallery_source_024.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

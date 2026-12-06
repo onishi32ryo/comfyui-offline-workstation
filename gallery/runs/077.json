@@ -1,0 +1,29 @@
+{
+  "case": {
+    "id": 77,
+    "kind": "outpaint",
+    "title": "Extend storefront left",
+    "prompt": "rainy bookshop street at blue hour, continue the sidewalk and the shop facade",
+    "source": 30,
+    "pad": [
+      192,
+      0,
+      0,
+      0
+    ],
+    "seed": 5844,
+    "size": [
+      704,
+      512
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "2eac02ff-be6d-4dd6-911e-77b05d216f46",
+  "duration_seconds": 1.897,
+  "sha256": "a9ecac9a8424000aa43a729f452e808a4f98e97714eec5bececf274adb757f8b",
+  "input": "gallery_source_030.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

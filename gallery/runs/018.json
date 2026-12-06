@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 18,
+    "kind": "sdxl",
+    "title": "Isometric workspace",
+    "prompt": "isometric 3D illustration of a tidy home workspace, mint and cream, smooth clay materials",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1859
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "0a193834-383e-4299-b702-8aa30d2c8ea1",
+  "duration_seconds": 3.827,
+  "sha256": "a6d12340e7b2e6790180ae077f022687117702dbd51812c634cafef275a49757",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

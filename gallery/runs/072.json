@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 72,
+    "kind": "inpaint",
+    "title": "Bottle background: Cream pedestal",
+    "prompt": "cream travertine surface, subtle pores, soft daylight, background only, no extra objects",
+    "mockup": "bottle",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "86c2d6c4-3331-4ad3-a49c-67e442885b6e",
+  "duration_seconds": 3.234,
+  "sha256": "4f53a7ce38a01e10e58b213c0f2f5eb37b3817a95f49b3f1f818f9709d44b790",
+  "input": "gallery_demo_bottle_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

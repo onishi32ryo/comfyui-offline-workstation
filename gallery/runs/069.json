@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 69,
+    "kind": "inpaint",
+    "title": "Mug background: Warm terracotta",
+    "prompt": "warm terracotta matte plaster, soft shadow, editorial lighting, background only, no extra objects",
+    "mockup": "mug",
+    "seed": 4922,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "19417a0f-7b6b-4bdf-8033-039824fcc898",
+  "duration_seconds": 3.225,
+  "sha256": "812572d47572cd9f6035180fe98678b7afb8eb7f6186f4158cb0471fd9393667",
+  "input": "gallery_demo_mug_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 28,
+    "kind": "sd15",
+    "title": "Lightweight: Monochrome vase",
+    "prompt": "white ceramic vase with dried grasses in an all-white studio, subtle warm shadows",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2847
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e8e4eb0d-d2b2-442a-81d5-8a4342a3e4c5",
+  "duration_seconds": 1.906,
+  "sha256": "2f95983e62dbd77af650f918f80f9fffccaf23a7c208ed8eb62d538ede32e5b3",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

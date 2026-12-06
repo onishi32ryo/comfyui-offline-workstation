@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 63,
+    "kind": "inpaint",
+    "title": "Same watch: Sand and stone",
+    "prompt": "soft pale sand with fine natural texture, relaxed daylight, no extra objects, background only, no extra objects",
+    "mockup": "watch",
+    "seed": 4842,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "9c785b2e-dec0-4db1-8a1b-97f618bc1ec6",
+  "duration_seconds": 3.198,
+  "sha256": "ce59b48be03bf422a24a783a84d0c784c0461ea86d987512e0819ce7e102644a",
+  "input": "gallery_demo_watch_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

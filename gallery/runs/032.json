@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 32,
+    "kind": "sd15",
+    "title": "Lightweight: Desert observatory",
+    "prompt": "small observatory on a red desert ridge, starry night, wide cinematic composition",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2851
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e185a9a9-cf32-4e00-9f83-ce1b7212442c",
+  "duration_seconds": 1.88,
+  "sha256": "d1061030f27560bf9ed4fc3c42ec1b13bdc8b7e81a21fcd88b4a29f652493c25",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

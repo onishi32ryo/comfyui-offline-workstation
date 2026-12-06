@@ -1,0 +1,24 @@
+{
+  "case": {
+    "id": 99,
+    "kind": "refiner",
+    "title": "Base + refiner: Paper-cut fox",
+    "prompt": "orange fox in a forest clearing, layered paper-cut illustration, tactile paper edges",
+    "source": null,
+    "compare": 15,
+    "seed": 1856,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "90ef313c-e5c2-48cd-b115-e77a66ecb6ca",
+  "duration_seconds": 3.829,
+  "sha256": "6f8edd84533715b3fbba4bb787932f7a5d864da9752ffbab548223521f824ea4",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

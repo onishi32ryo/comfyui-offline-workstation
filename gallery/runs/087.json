@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 87,
+    "kind": "upscale",
+    "title": "4x upscale: Fragrance bottle",
+    "prompt": null,
+    "source": 25,
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "633255df-c0f7-4825-858d-f8ef5c00b714",
+  "duration_seconds": 1.37,
+  "sha256": "c0186a9517920ee1bf45c684a1153d54910481a01141a79406799ec92c4f0d64",
+  "input": "gallery_source_025.png",
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

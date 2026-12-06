@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 13,
+    "kind": "sdxl",
+    "title": "Ramen bowl",
+    "prompt": "overhead food photograph of ramen with scallions and soft-boiled egg in a dark bowl",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1854
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "eaafc282-162f-4bd3-b147-dfc8e475897b",
+  "duration_seconds": 3.798,
+  "sha256": "1a689dc31fb9bcf5277208e1100e38ff91cffaa4d0009ec15f1610a37f20a86d",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

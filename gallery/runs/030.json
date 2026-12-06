@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 30,
+    "kind": "sd15",
+    "title": "Lightweight: Night storefront",
+    "prompt": "unbranded bookshop at blue hour, warm interior lights, rain reflections, architectural photography",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2849
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "4e216c70-b23a-4c16-b611-3c5dbcbd4210",
+  "duration_seconds": 1.933,
+  "sha256": "99080840afceeab1939dc139a9fc635b04ccdcee27b9b2500dd69dbc02ab60d1",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

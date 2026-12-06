@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": 61,
+    "kind": "inpaint",
+    "title": "Same watch: Green marble",
+    "prompt": "dark forest green marble with subtle cream veins, tasteful editorial lighting, background only, no extra objects",
+    "mockup": "watch",
+    "seed": 4842,
+    "size": [
+      768,
+      768
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "b3515cdc-501b-4203-9ab0-7a33fd1e7489",
+  "duration_seconds": 3.168,
+  "sha256": "d97fdf75d312a43a9b77123b482909e92dcb2b0fa1322e678487152a01e8f6b3",
+  "input": "gallery_demo_watch_mask.png",
+  "protected_pixels_max_channel_delta": 0,
+  "warnings": []
+}

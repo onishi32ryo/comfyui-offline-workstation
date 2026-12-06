@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 14,
+    "kind": "sdxl",
+    "title": "Market stall",
+    "prompt": "farmers market stall with pears and baskets, warm late afternoon light, documentary photograph",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1855
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "e56732d5-1ba1-43b9-a426-37c5b5465de0",
+  "duration_seconds": 3.83,
+  "sha256": "ccb261f063eb9d9474ef54fa49d0f0335245481c823a4ae3468b8c261409b857",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

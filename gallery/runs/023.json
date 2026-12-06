@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 23,
+    "kind": "sd15",
+    "title": "Lightweight: Studio watch",
+    "prompt": "a single unbranded silver analog wristwatch on charcoal slate, studio macro photograph",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2842
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "dc002e31-d17c-46ea-86f2-d60f503fea77",
+  "duration_seconds": 4.345,
+  "sha256": "869ba168395ab75b59f32c3e2c3615198bce403daa1594734f06c130fca441dc",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

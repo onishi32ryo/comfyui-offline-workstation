@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 19,
+    "kind": "sdxl",
+    "title": "Macro fern",
+    "prompt": "macro photograph of an unfurling fern frond, rain droplets, dark green background",
+    "size": [
+      768,
+      1152
+    ],
+    "seed": 1860
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "bad40830-2f32-47f4-a907-444d7325a6bc",
+  "duration_seconds": 3.788,
+  "sha256": "19c7b5169265efc644c629ab0e1dfb50431b5e0265eb90e0211a3d2e4c964e20",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

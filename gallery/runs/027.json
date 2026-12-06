@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 27,
+    "kind": "sd15",
+    "title": "Lightweight: Citrus flat lay",
+    "prompt": "top-down photograph of sliced blood oranges on pale pink paper, graphic arrangement",
+    "size": [
+      512,
+      512
+    ],
+    "seed": 2846
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "ae1310e8-09de-4a1c-800d-ac72b987baac",
+  "duration_seconds": 1.924,
+  "sha256": "8e6e6b8104717c335d9539ce145a40a8c2098dd7ed291c95755bc59b0b024a83",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 22,
+    "kind": "sdxl",
+    "title": "Negative space product",
+    "prompt": "small clear glass bottle in the lower right, large empty pale blue studio backdrop for copy, no text",
+    "size": [
+      1152,
+      768
+    ],
+    "seed": 1863
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "69c4200b-0323-4f4d-a511-cb550f00166d",
+  "duration_seconds": 4.425,
+  "sha256": "a09c076038e1f74d7ef64c01ca0f963fcda45d6dd2e3c52b6bf6afff184fa0df",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 11,
+    "kind": "sdxl",
+    "title": "Woodland cabin",
+    "prompt": "cabin in a misty evergreen forest, muted blues and greens, editorial travel photography",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1852
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "721755c1-ef34-41ba-806d-1c8f9d901d0c",
+  "duration_seconds": 3.832,
+  "sha256": "7c855062048f8a7ecacdad7ca1865c7e404ed4d42d824d393952a9889747f69a",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

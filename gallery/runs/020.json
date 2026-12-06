@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 20,
+    "kind": "sdxl",
+    "title": "Textile pattern",
+    "prompt": "evenly spaced indigo waves and coral shapes as a textile pattern study, overhead view",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1861
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "5593cdc9-6657-40a2-993c-d34446e91ddb",
+  "duration_seconds": 3.793,
+  "sha256": "ce7179178216d2abf29ad51b3b1b60c833a33f72ba5f18db329c152c2de3253e",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}

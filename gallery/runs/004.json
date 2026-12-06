@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": 4,
+    "kind": "sdxl",
+    "title": "Trail shoe",
+    "prompt": "a single green trail running shoe on dark basalt, clean catalogue photograph",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1845
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "prompt_id": "4bafb48a-1d13-4406-b9a2-209b64f0c0ef",
+  "duration_seconds": 3.816,
+  "sha256": "9de7feaeab3c0e2b58d23540deb5223880af1e1877b1ce7c040b49eeccf4ed24",
+  "input": null,
+  "protected_pixels_max_channel_delta": null,
+  "warnings": []
+}
