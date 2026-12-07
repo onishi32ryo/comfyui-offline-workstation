@@ -1,0 +1,41 @@
+{
+  "case": {
+    "id": 173,
+    "group": "backgrounds",
+    "title": "SDXL inpaint: watch on graphite wash",
+    "size": [
+      768,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "operation": "inpaint",
+    "prompt": "fine matte graphite concrete, soft cool gray gradient, slight upper-left sidelight, background only, no extra objects",
+    "inputs": [
+      "gallery_demo_watch_mask.png"
+    ],
+    "seed": 7604,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "604d2efb-68d4-4335-bd61-487a1a6dca91",
+  "seconds": 4.409,
+  "files_sha256": {
+    "results": "dcd3df0303bd0344aaec5ab8b3b1aa21bf9f9f87370a03cf9e9918ae360c7e92",
+    "thumbnails": "764e04979c894fde893c1c706714458c8c79f1a8afeb2d4b6115c79aa84c1c8e",
+    "api": "555527c7b777c1aa952abf18a45add8342196b794f1a508d303edc1ee3ee78b1",
+    "ui": "92a2fbaace6c7e2dbd3943296e05f9566002fbb34e93b954ab755f6827f4423e"
+  },
+  "inputs_sha256": {
+    "gallery_demo_watch_mask.png": "f46e04741f07465b9ad8aa3a21e8a2e0004aed22f846b140a0bc73257a809109"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 160,
+  "warnings": []
+}

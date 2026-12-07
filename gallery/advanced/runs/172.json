@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 172,
+    "group": "sdxl-img2img",
+    "title": "Silver fern — denoise 0.60",
+    "size": [
+      768,
+      1152
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "macro photograph of an unfurling fern rendered as oxidized silver, delicate veins and black backdrop",
+    "inputs": [
+      "v2_source_019.png"
+    ],
+    "original": 19,
+    "seed": 7509,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.6,
+    "compare": 171
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "bb57aea7-b262-4e95-b594-cc12a1bee3de",
+  "seconds": 4.206,
+  "files_sha256": {
+    "results": "cb72b0d9418251a2ba1bafdecb54feba1ad67bcd8129f7ee7689e91dbba247f1",
+    "thumbnails": "29360c0e4e395b8c3a7f180c49d0cc0af967e7bf2053f8a26ad462c6e3bac391",
+    "api": "6c6d794e980f804f6f414d76b67d51fc11a125a760cd841c2f2ebacde1afcc4e",
+    "ui": "858adb0e1f357f72eafb7bd726fdeabe12e9f029985404106a38a85fa03a4eb1"
+  },
+  "inputs_sha256": {
+    "v2_source_019.png": "6c8870d196e85b95dd5942342050e6131566e6bb401ace868c13d1ed23c30c1a"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

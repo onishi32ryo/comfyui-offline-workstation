@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 120,
+    "group": "z-turbo",
+    "title": "Empty plate: Pale eucalyptus",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Pale desaturated eucalyptus green matte plaster, soft broad studio light from upper left. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7207,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "61bf8e4a-6593-4fec-81be-ef25300f2ecd",
+  "seconds": 2.108,
+  "files_sha256": {
+    "results": "56638e712dfd98a38f45e10ac34707902714d70c780d13ec55b04b9fd97d16d2",
+    "thumbnails": "e2797512a2234e0dac6a1d156b77b80efc58f832396337c6d851eeb53175f8ef",
+    "api": "b8271a6f70459e4414cb12bc30ba35d641f2a4d75db80771a22be14d1ec33953",
+    "ui": "401291886c4c6cd47b246e0c7d28e02f0ef53b6b1e63853b435a46fc1b6b6c21"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 157,
+    "group": "sd15-guidance",
+    "title": "Paper jellyfish — CFG 5",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "a single jellyfish made of translucent lavender craft paper, dark blue backdrop, centered studio artwork",
+    "seed": 7408,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "f6ab6ef7-4636-4ca6-8d7f-ec1258b65468",
+  "seconds": 1.611,
+  "files_sha256": {
+    "results": "11ad72837426f0261d8b8ac5f36632e6d024f06558f9691495f8041e84474aad",
+    "thumbnails": "47f665fe6e9ea96700dc6afa37735ac4fa99fcec31772488768aa5a1df46c717",
+    "api": "bd5cb67e056c97994eacb01f6f9161e954989b582faa04aca90e5a4a45e3d98e",
+    "ui": "14ff816ea4e17a5f59637098415dae28ef87638fcc59b36a45695d4a24734ec7"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

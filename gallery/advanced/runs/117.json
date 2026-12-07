@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 117,
+    "group": "z-turbo",
+    "title": "Empty plate: Obsidian slate",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Matte black slate with fine grain, soft window light from upper left, subtle surface texture. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7204,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "7b9ca646-db9a-4fca-9183-40eed0543bdc",
+  "seconds": 2.142,
+  "files_sha256": {
+    "results": "6cf8fab4aebc0ce3ff3c41937cedd7f3be2be6e49a4cd6006a4bb47a31b0fd89",
+    "thumbnails": "19a5ab3bb108bb50b782df08963ffa0dc5e18bbce83012fdf45d9153d6300aad",
+    "api": "8f9163559b5bca38e2390e721c67d65d0426287dc4e38fc4a2e21c3a617fbb7b",
+    "ui": "ec2cdd451d6069f176bf77dbc01897f63a5f96031d4b6f519638eb0d81759d68"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

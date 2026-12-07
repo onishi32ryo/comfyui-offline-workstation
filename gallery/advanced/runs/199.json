@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 199,
+    "group": "custom-nodes",
+    "title": "Lemon tart — natural matte",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Real-ESRGAN x4plus",
+    "operation": "finish",
+    "inputs": [
+      "v2_result_155.png"
+    ],
+    "from_new": 155,
+    "saturation": 0.78,
+    "contrast": 0.93,
+    "brightness": 0.02,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "b32f5075-192c-4593-8614-e13a4a51780a",
+  "seconds": 1.127,
+  "files_sha256": {
+    "results": "dbba57c5a872d0815ef23b2894985f907727fb0c1700caa62305d6c41f88f969",
+    "thumbnails": "05eb7a559ad2b0180ffc5678bee37bd906761ec794b3b6b6e9ece8bc0faf77ff",
+    "api": "2e6b0f87e728ac4ca4399ce45006c287d85d487977dbc3f225b4b7e4aec62ffa",
+    "ui": "be6182d9dba68849278cd761eb3689e8b0d0ca4d098101d65426256c9d41c5ee"
+  },
+  "inputs_sha256": {
+    "v2_result_155.png": "3c8ecb8c9871c67dba33f1c580a58c60a01ae2f94bd2debf2d5f82c775da091c"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

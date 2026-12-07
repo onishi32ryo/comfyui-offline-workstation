@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 125,
+    "group": "sdxl-settings",
+    "title": "Frost on fern — Euler, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Macro botanical photo of frost crystals along a curling green fern frond, cool morning light, deep forest green background",
+    "seed": 7304,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "503aed7f-9c90-4ecf-9dc4-7b40a331df02",
+  "seconds": 10.09,
+  "files_sha256": {
+    "results": "c4b715d957f4cf4a7a48a21b5a5e550b6eca3a7d3f890fd4434dab7420b0f3cf",
+    "thumbnails": "284039464585412bed9558ad686075839c7462ac7cf493193828cac5e09d9fca",
+    "api": "f0fb4062b5d69e19e570ba7540aced745607fea976018241ccb340cb16c5c2ac",
+    "ui": "b4b9f7dfc5ea16d3ff02efdaa7071744d89b1d8b9a55878850925b7a212fdcc2"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

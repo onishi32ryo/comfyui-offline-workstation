@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 144,
+    "group": "sdxl-settings",
+    "title": "Autumn bookshop — DPM++ 2M, Karras, 32 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Architectural photograph of a small bookshop interior in autumn, a reading chair by a rain-streaked window, warm lamp glow",
+    "seed": 7308,
+    "steps": 32,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 143
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "71199e22-5a3b-4032-926c-1368823eb438",
+  "seconds": 5.263,
+  "files_sha256": {
+    "results": "870da12920274c3250b634662bb9d40f99f54a1bc1f24ab0569904eafe7e01f8",
+    "thumbnails": "296c16099115d93378e825dbf7d1f169a625421b5d7437b2b2d1e3080cad066b",
+    "api": "e38be9fd5ca4cfd6401c51a80ef11b2be0dca7a001e737908cdf2d500fdb5790",
+    "ui": "e6fa9960c5ad2b09f5724448a8b46a455bcafde86a2c8f4ee3a8e21152970eee"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

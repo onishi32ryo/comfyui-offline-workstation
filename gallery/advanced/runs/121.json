@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 121,
+    "group": "z-turbo",
+    "title": "Empty plate: Warm limestone",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Honed beige limestone with subtle small pores, light from upper left, warm neutral color. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7208,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "3888d616-ed9a-4ed5-beb1-e01687c7ad3b",
+  "seconds": 2.186,
+  "files_sha256": {
+    "results": "a28c85d07026f9724e69c324e117a2bc3a5dbcd3b70edb264f5a68ca0da03f23",
+    "thumbnails": "812e1036e7d033713fb0aa8c642bf07f89487b26e27de540e13eb6905186ead7",
+    "api": "384f0e5e7126c1f1e2fa15cd8b644787465fb22a145ba22b076963a91874440c",
+    "ui": "97792f0b501eb38c903f10fb966414a5119a6a2691fa2e45452687b3a731283d"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

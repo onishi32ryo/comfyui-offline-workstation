@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 133,
+    "group": "sdxl-settings",
+    "title": "Ink-and-gouache orca — Euler, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "A single orca surfacing beside an iceberg, editorial gouache and ink illustration, textured pale blue paper, strong shapes, no lettering",
+    "seed": 7306,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "f96c4bb9-b208-4392-a845-4f2f2a476a35",
+  "seconds": 3.678,
+  "files_sha256": {
+    "results": "18fddc6108f5d3f1f78ea8afc4fd5da633e387716151ceb30d75cec131a0a4d9",
+    "thumbnails": "32309ccef1b019d963823eb00eb0dfa1d7c7c777a288b960ad50d21319a8490d",
+    "api": "fd38032cfcf70fd4cd187f0b5e9c1b579905db5b972596fea4719fcfbdaa9dea",
+    "ui": "81de48a5db9184d54852368fcb522bc02b2fbfd75aa8a600282afd7bc688da28"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

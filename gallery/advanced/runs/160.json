@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 160,
+    "group": "sd15-guidance",
+    "title": "Mountain station — CFG 8",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "small railway station surrounded by pines and snowy mountains, soft dawn illustration, no lettering",
+    "seed": 7409,
+    "steps": 20,
+    "cfg": 8.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 159
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "ccce1d0d-d83f-4fb9-8a46-4070726a1304",
+  "seconds": 1.636,
+  "files_sha256": {
+    "results": "ab9a9a88efe091014975fe00f7cae9218a8ab3e2afc0eaea501f63f66e03e566",
+    "thumbnails": "d7535f6cf8e2b594778abd51b642f2edd5c3d3b09e195a1e3882faa363937f94",
+    "api": "c363edb6ea58c91efdc4e899388e54dcf01e58f65a2ce8503dc937877b21b283",
+    "ui": "2189bb96d507173840677ef432515176931304ed9b49198489cdf0eb1b355a60"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

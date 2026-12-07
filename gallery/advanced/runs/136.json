@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 136,
+    "group": "sdxl-settings",
+    "title": "Ink-and-gouache orca — DPM++ 2M, Karras, 32 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "A single orca surfacing beside an iceberg, editorial gouache and ink illustration, textured pale blue paper, strong shapes, no lettering",
+    "seed": 7306,
+    "steps": 32,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 135
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "a325315c-c1eb-4658-9a7c-1606fd16acfd",
+  "seconds": 4.796,
+  "files_sha256": {
+    "results": "606b699042c27e608c19118b4a5f389983d369839bd8d4d126859a01345e25d7",
+    "thumbnails": "35d484ad3fbf3d41e4d944f9c74e32459a31651628a6dea9779d80bf72ed6228",
+    "api": "6b74dce7ebd5221ec7529f6e67b9a89a7d9211d42170be2cb290217b71570cea",
+    "ui": "da1d8f3ea9560f7827b834c8e57bea515ea63a5ac9355b1591f17125b7e4dc86"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

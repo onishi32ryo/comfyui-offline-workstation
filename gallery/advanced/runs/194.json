@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 194,
+    "group": "custom-nodes",
+    "title": "Panda — punchy editorial",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": null,
+    "operation": "finish",
+    "inputs": [
+      "v2_result_101.png"
+    ],
+    "from_new": 101,
+    "saturation": 1.23,
+    "contrast": 1.16,
+    "brightness": -0.02,
+    "compare": 193
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "edd51eed-ff51-4e77-9d4c-f347ed20e032",
+  "seconds": 0.613,
+  "files_sha256": {
+    "results": "3b53e96327a55845d5696f48ecd59e0c83e09ccc6061e0d64ae2718ae4c6061f",
+    "thumbnails": "d698afe7dd33ab972447ac39fa6e9f39657f2cb8396e3d17ad982c7b3745aac0",
+    "api": "85a7a7668159276257f8cb36696672695d035a5be76dbe45135a8ad9682a33d2",
+    "ui": "86582259ff73fbafcad6ca1a92f10d73fa0da09f4a2be89261fead0ed85244ae"
+  },
+  "inputs_sha256": {
+    "v2_result_101.png": "965e032d65761360a407f35727647be1297a368c0b2545412f54bc0cb1096b4e"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

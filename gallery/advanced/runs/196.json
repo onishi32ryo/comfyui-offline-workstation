@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 196,
+    "group": "custom-nodes",
+    "title": "Celadon tea set — punchy editorial",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": null,
+    "operation": "finish",
+    "inputs": [
+      "v2_result_107.png"
+    ],
+    "from_new": 107,
+    "saturation": 1.23,
+    "contrast": 1.16,
+    "brightness": -0.02,
+    "compare": 195
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "c7d27872-af63-44c2-8c5b-8f43d417cff2",
+  "seconds": 0.611,
+  "files_sha256": {
+    "results": "acebc999e30204f29eef53e5deff0ce58f1d573d6407a8d8aba1d0d47a9395f2",
+    "thumbnails": "1696a253ce579b2e4c53c3d7f635bef6f25b099e7c13d512a4f14f0032768825",
+    "api": "d73f70f9d044bd5fb74d5037f1869ff0edfe044a6c0686da7c16e4b862e2c8b2",
+    "ui": "3ceeae98d9e5c743ed0ff9d33618321777686c2e8d6266afc4deb15d70de6edf"
+  },
+  "inputs_sha256": {
+    "v2_result_107.png": "ad3c9e161e98e4feea9410b7c6d18c979255d4843063809792549aba8879f144"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

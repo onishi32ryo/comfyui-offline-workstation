@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 130,
+    "group": "sdxl-settings",
+    "title": "Greenhouse at blue hour — DPM++ 2M, normal",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Wide photograph of a Victorian glass greenhouse at blue hour, warm lights inside, cool evening fog outside, symmetrical composition",
+    "seed": 7305,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 129
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "7fd96572-4b5e-4f7b-bb3b-b3262eb2108e",
+  "seconds": 3.663,
+  "files_sha256": {
+    "results": "2097cacc6b05e13ef286c6143a6135684e76c5b9559b673eecf390cdf3472b2d",
+    "thumbnails": "d59f23673b350a97a24ad7362e1fee641c45854b44e6bfa4c32c013f2537f682",
+    "api": "9bde11c4e7b49a6b9ae3c102c5524e8fa11c623c2055dbcf8134fe655e1253d5",
+    "ui": "99f91c3bfb184ce8a2ccea407839ea35c3b3921588ecb374a21776e0e79a74c0"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

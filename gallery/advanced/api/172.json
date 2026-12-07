@@ -1,0 +1,111 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "v2_source_019.png"
+    }
+  },
+  "2": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": [
+        "1",
+        0
+      ],
+      "vae": [
+        "2",
+        2
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": [
+        "2",
+        1
+      ],
+      "text_g": "macro photograph of an unfurling fern rendered as oxidized silver, delicate veins and black backdrop",
+      "text_l": "macro photograph of an unfurling fern rendered as oxidized silver, delicate veins and black backdrop",
+      "width": 768,
+      "height": 1152,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 1152
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": [
+        "2",
+        1
+      ],
+      "text_g": "blurry, distorted anatomy, duplicate subjects, unwanted lettering, watermark",
+      "text_l": "blurry, distorted anatomy, duplicate subjects, unwanted lettering, watermark",
+      "width": 768,
+      "height": 1152,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 1152
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "3",
+        0
+      ],
+      "seed": 7509,
+      "steps": 24,
+      "cfg": 6.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 0.6
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "2",
+        2
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "7",
+        0
+      ],
+      "filename_prefix": "gallery_172"
+    }
+  }
+}

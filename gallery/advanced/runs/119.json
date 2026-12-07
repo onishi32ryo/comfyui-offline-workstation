@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 119,
+    "group": "z-turbo",
+    "title": "Empty plate: Cream terrazzo",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Cream terrazzo tabletop with tiny muted chips, soft broad daylight from upper left. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7206,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "0b6718af-50a3-4125-acb7-10418cbdcf8b",
+  "seconds": 2.15,
+  "files_sha256": {
+    "results": "5425bf9baf7f037dbb351af8ad3545a1a2efc723e223e841bd45e6cedefd7b90",
+    "thumbnails": "5970b426dbe238ce321a6f71ec160b906f5e15c9021b3fa3eccb0847fe9f6fd7",
+    "api": "4d28f3d377e3ba5101cdcc9043f83e4292db0ea5b7e4a2ce1993f1016ff7659f",
+    "ui": "04703195e79922a7738d3ad5b18f05d234c7833cc29c27466916f7c2ec588bd8"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

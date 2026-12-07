@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 170,
+    "group": "sdxl-img2img",
+    "title": "Fox as enamel — denoise 0.60",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "a stylized orange fox, glossy enamel pin with gold contours, soft dark green textile backdrop",
+    "inputs": [
+      "v2_source_015.png"
+    ],
+    "original": 15,
+    "seed": 7508,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.6,
+    "compare": 169
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "1fb61224-743b-4a5e-bc71-d2f5a184e448",
+  "seconds": 4.274,
+  "files_sha256": {
+    "results": "e9f18ac0e795b29fdfede8dfa0be526a2d3c80242424878bc0be1350f49a51d8",
+    "thumbnails": "e4f6af222a5330b9d16ae0a729f427ae9099d6de7ffc1d5edefdd9224351b0f6",
+    "api": "a87a354aee8a4568628ddefd37407c5cb1b9746fa4e5e349858f852f53b0ec2f",
+    "ui": "c4bc6ce5c5de3fdaf1dfc2a4ff69128c4c07fd14e659a800d29ee93434720fd5"
+  },
+  "inputs_sha256": {
+    "v2_source_015.png": "eb6aa812695c09603f3153d6627244d0a5cdd998b19a86013693f8b6395f27df"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

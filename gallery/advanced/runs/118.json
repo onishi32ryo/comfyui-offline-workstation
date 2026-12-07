@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 118,
+    "group": "z-turbo",
+    "title": "Empty plate: Cool brushed metal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Desaturated blue-gray brushed metal with fine horizontal grain, soft upper-left light. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7205,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "89931e21-28f1-4527-a1f6-276d33d2028b",
+  "seconds": 2.121,
+  "files_sha256": {
+    "results": "530b14a05cd4aa240340e4868931d2f7c722a54c4789c8cf6b8caeea8244e7a1",
+    "thumbnails": "695b6285c3f8d31bf74ac4fa5d11b3bbcc9350069ffc3d1eab06d1c6f3f6a0e8",
+    "api": "a9f36edf9722d14a4892d93830b1c94971f2bbdff58a3c475b2c330619c562ab",
+    "ui": "f805e4b58b925f11b2b7eb68e115a872242cb785ad4a59251241acbeedfb7f88"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

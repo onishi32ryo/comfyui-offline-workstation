@@ -1,5 +1,8 @@
 # 100 offline ComfyUI examples
 
+Looking for the next set? See [cases 101–200](advanced/README.md) for Z-Image Turbo,
+controlled settings comparisons, more background replacements, and optional custom nodes.
+
 Every example was run with the bundled models on ComfyUI v0.47.0. Open the full PNG by clicking its preview.
 The UI JSON imports into ComfyUI; API JSON and run records are included for reference. No extra models or nodes are required.
 

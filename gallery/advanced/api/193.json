@@ -1,0 +1,30 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "v2_result_101.png"
+    }
+  },
+  "2": {
+    "class_type": "AIStudioGalleryColorFinish",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "saturation": 0.78,
+      "contrast": 0.93,
+      "brightness": 0.02
+    }
+  },
+  "3": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "gallery_193"
+    }
+  }
+}

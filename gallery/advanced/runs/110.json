@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 110,
+    "group": "z-turbo",
+    "title": "Kingfisher above a river — 12 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Close wildlife photograph of a single kingfisher perched on a low twig overlooking a quiet river, crisp turquoise feathers, muted out-of-focus riverbank, dawn light",
+    "seed": 7108,
+    "steps": 12,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": 109
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "46b30390-6cdc-4f79-9346-e1a1b5609a58",
+  "seconds": 2.663,
+  "files_sha256": {
+    "results": "cceb9c3f4c7d2b431b986ccc3bfd1c4ec745bab04104d699e97a745c8daedcdb",
+    "thumbnails": "d852c5c31952b8d934b70903cedb4fc4306f53142f1a6043efc57f03dcb67242",
+    "api": "6f011d043e8ac30d215c0b86193c18493ef3c807547a572c3f85e537caf61c9f",
+    "ui": "b1c4b9992fcd9c6a9cbaacec979c060e613abd195d215544be4b9b8777d93718"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

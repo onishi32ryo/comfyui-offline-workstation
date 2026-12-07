@@ -1,0 +1,38 @@
+{
+  "case": {
+    "id": 186,
+    "group": "custom-nodes",
+    "title": "Panda to story portrait — cover",
+    "size": [
+      768,
+      1024
+    ],
+    "model": null,
+    "operation": "fit",
+    "inputs": [
+      "v2_result_101.png"
+    ],
+    "from_new": 101,
+    "mode": "cover",
+    "pad": 0.12,
+    "compare": 185
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "66beb63d-e416-4053-8083-8ae46d95d894",
+  "seconds": 0.605,
+  "files_sha256": {
+    "results": "fec13e8fecdad1d432ef7973c7cea4e47e8225481596cdbdc4ae4f85dbc3aba4",
+    "thumbnails": "42868822a48bdee515771095e0218996cbd2b0c1e7eea235d83550334bf87875",
+    "api": "8ae7c8c05e1b2b219a5e38031b075cfd382e900534afe86bc3c49ef812ba8e7d",
+    "ui": "d6e05f8a15e4a68914211f9d59c5eb7d4292cbc517c954c482aaafbd6bf2a26b"
+  },
+  "inputs_sha256": {
+    "v2_result_101.png": "965e032d65761360a407f35727647be1297a368c0b2545412f54bc0cb1096b4e"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

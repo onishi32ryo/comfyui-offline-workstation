@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": 180,
+    "group": "backgrounds",
+    "title": "Composite: watch on cool brushed metal",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "composite",
+    "plate": 118,
+    "inputs": [
+      "gallery_demo_watch_mask.png",
+      "v2_plate_118.png"
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "8716d14f-72d7-4292-b9b8-bec8675ea825",
+  "seconds": 0.685,
+  "files_sha256": {
+    "results": "a6ee20fbb0e6ffae5c274ae1ee75150deb96675b2e787f1e9dfe58de25dae6b0",
+    "thumbnails": "b6c03de986d4093881a77dfcceb6339529b398316bbad6b5650b3068ad0e5650",
+    "api": "832420815bb9349d99dd197c245df63afd08a4cbd1c3850432d5375863ad4da2",
+    "ui": "895479f71cb05a16881024e1fbd2c35ce5ffa90258d5ada34b27a1c25c5bcea0"
+  },
+  "inputs_sha256": {
+    "gallery_demo_watch_mask.png": "f46e04741f07465b9ad8aa3a21e8a2e0004aed22f846b140a0bc73257a809109",
+    "v2_plate_118.png": "00f25ed32847c587b1e4aaee9c4d53fb16565fd69290f9aa7d172d1f45b43086"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 97,
+  "warnings": []
+}

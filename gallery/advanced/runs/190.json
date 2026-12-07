@@ -1,0 +1,38 @@
+{
+  "case": {
+    "id": 190,
+    "group": "custom-nodes",
+    "title": "Perfume to landscape — cover",
+    "size": [
+      1024,
+      768
+    ],
+    "model": null,
+    "operation": "fit",
+    "inputs": [
+      "v2_result_103.png"
+    ],
+    "from_new": 103,
+    "mode": "cover",
+    "pad": 0.12,
+    "compare": 189
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "0cb6aaa2-4a4b-4c8f-acc1-bb95d10efa3f",
+  "seconds": 0.577,
+  "files_sha256": {
+    "results": "28fdfba475c9549a6f455604db23c53f34f637d89ef558a5e40a405a971b4697",
+    "thumbnails": "8e304c95b32235b6262c97cdb8c921f5839c00e98298e97433ff6395d614e2cb",
+    "api": "ad3b147271dda50fce4336a6a4d38b848fd7ca0f158bdacb6c66e0e751c2636f",
+    "ui": "a58737bb8ea111662d65ed7c6a286063d76986a5fc404e344d77fbb034a32efc"
+  },
+  "inputs_sha256": {
+    "v2_result_103.png": "ac416c17289e62e76810442b5c57f160c6b7246617163524f29041b39dc0ca30"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

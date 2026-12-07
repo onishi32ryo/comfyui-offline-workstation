@@ -1,0 +1,38 @@
+{
+  "case": {
+    "id": 192,
+    "group": "custom-nodes",
+    "title": "Linen to wide banner — cover",
+    "size": [
+      1024,
+      576
+    ],
+    "model": null,
+    "operation": "fit",
+    "inputs": [
+      "v2_result_123.png"
+    ],
+    "from_new": 123,
+    "mode": "cover",
+    "pad": 0.12,
+    "compare": 191
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "431c4814-ff66-4ae2-9278-db28be394cc5",
+  "seconds": 0.581,
+  "files_sha256": {
+    "results": "f8b5090ce38ceadd7d9ba4ff016f4fb111fc0d6a9c5e27a68703025f114fffd4",
+    "thumbnails": "9ec4f4d979a83e34d7090b1f3288c47c4528bab65d4fe22c4525266a1e5805c4",
+    "api": "23f52a04cbdeaee085d8f7a5f3700836a78773c2da6a61819af14b24fd3f1d1a",
+    "ui": "a8b63d97e88f472ffd86340e3d1421c17efb2913e70b6cb241a8db8eb11f4968"
+  },
+  "inputs_sha256": {
+    "v2_result_123.png": "3a2c8e26eade07caf33c75401b3ce13c2aceee90e42c876f63b9cb8b0beac960"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

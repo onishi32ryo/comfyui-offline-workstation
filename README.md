@@ -12,10 +12,11 @@ The [export manifest](EXPORT_MANIFEST.md) records the verified artifact sizes
 and purposes. For the runnable application only, restore ZIP 02, with ZIP 03
 optional if you need the included prerequisites.
 
-New to ComfyUI? Start with [100 offline examples](gallery/README.md).
-Each includes the generated PNG, an importable workflow, and the prompt or
-input needed to rerun it. The watch examples demonstrate replacing the
-background without changing any protected pixels on the watch.
+New to ComfyUI? Start with [cases 001–100](gallery/README.md). Then try
+[cases 101–200](gallery/advanced/README.md) for Z-Image Turbo, sampler and
+guidance comparisons, background replacement, and optional custom nodes.
+Every case includes its result and an importable workflow. The examples
+are separate from the application and model downloads.
 
 This package was validated on the preparation VM. The destination Windows
 version, GPU, and driver still need checking. No destination GPU driver is

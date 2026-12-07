@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 145,
+    "group": "sdxl-settings",
+    "title": "Desert salt flat — Euler, normal",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "A winding path through an expansive salt flat at sunrise, lavender and copper clouds, distant mesas, very wide landscape framing",
+    "seed": 7309,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "a204fe71-6c9d-4362-b564-47c6d5d2c181",
+  "seconds": 3.714,
+  "files_sha256": {
+    "results": "19120710592e6dec6ef669181c2d076de55d5bd5680c1f17c1fcbad1de7ee6de",
+    "thumbnails": "a510b204e8130f8527161c56d3a607770ac27355110702e6296db2958ee5102c",
+    "api": "bec871571af2c4d51566c83d5b69344393efb08b2c9ee8b7fc63ec27728854b0",
+    "ui": "85ea1d1bff1f06eadf3f4239b6ce658903b03382135236570b1960221ad94693"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

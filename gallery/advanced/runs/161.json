@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 161,
+    "group": "sdxl-img2img",
+    "title": "Perfume editorial — denoise 0.25",
+    "size": [
+      768,
+      1152
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "a faceted amber perfume bottle on warm copper foil, directional rim light, glossy magazine product photography",
+    "inputs": [
+      "v2_source_003.png"
+    ],
+    "original": 3,
+    "seed": 7504,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.25,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "253c9d94-f59e-4dca-a18d-ccff944d5c1a",
+  "seconds": 9.883,
+  "files_sha256": {
+    "results": "ede4d0f95c65b2b5ec52e3838bba0216de00905af83045c9254eb258791c5e71",
+    "thumbnails": "0b0db6f44233bac0144dbcb203f1543a1db77cbc2e2ac1bf24982270aeefd069",
+    "api": "61ffd2a2d88273ee003146ed6568e3108c940e1c0c682438dfda00b703b566c0",
+    "ui": "6d7391d89cbc5d41394cc5531dd33e12f6156801d05b9ee1cda9b1edda823cc4"
+  },
+  "inputs_sha256": {
+    "v2_source_003.png": "192d23ba79c96adcfc687733140b384e6c68b65186e713a2ce7f0015c30d77b3"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

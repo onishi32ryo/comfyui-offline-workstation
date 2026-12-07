@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 150,
+    "group": "sd15-guidance",
+    "title": "Brass compass — CFG 8",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "a single closed-face brass compass on old canvas, warm light, macro product photograph",
+    "seed": 7404,
+    "steps": 20,
+    "cfg": 8.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 149
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "7f89c597-3c87-481e-a01b-33ea877da270",
+  "seconds": 1.631,
+  "files_sha256": {
+    "results": "ea0ec102092c39ef76b150dea1ae8c91b687267b7b1cdd78ab0e590a1e576613",
+    "thumbnails": "f0752b2bf143a8b49ecd9134af0b400d03053ca5028ac9e5de262b93257c2db7",
+    "api": "fa7c81b833c6193cd2ff1768466a6f9044e3f21001f63962f4f09523a3966ce0",
+    "ui": "b0cccfb29e3af8a52e04657ee593f891daf9564426dbdaf844bc5416dd470ff2"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

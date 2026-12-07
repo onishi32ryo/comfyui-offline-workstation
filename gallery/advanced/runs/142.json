@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 142,
+    "group": "sdxl-settings",
+    "title": "Autumn bookshop — DPM++ 2M, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Architectural photograph of a small bookshop interior in autumn, a reading chair by a rain-streaked window, warm lamp glow",
+    "seed": 7308,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 141
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "40f5d4d6-83d5-4070-a9b8-a527264c69f3",
+  "seconds": 3.674,
+  "files_sha256": {
+    "results": "cbb36484293443ffb0379060f6564481467ed661027cb87fd86dc092d5a76a27",
+    "thumbnails": "5a975f7f95b32683cffa4df0df77ead0571ff135f5d9567d972e54a855aab15e",
+    "api": "588cf67c981bdb781ed81759d6021df5fc4dc81e664e4b9def1b9eeb0dc3c275",
+    "ui": "781edb5e98c0729a4419c771742f7436d6b5482b4e6721a1682c92de3b97a212"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

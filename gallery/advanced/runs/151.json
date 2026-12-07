@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 151,
+    "group": "sd15-guidance",
+    "title": "Red bicycle — CFG 5",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "one red city bicycle leaning against a pale brick wall, afternoon light, street photograph",
+    "seed": 7405,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "a7969906-cc3e-4684-b2f6-ebb9caff3516",
+  "seconds": 1.635,
+  "files_sha256": {
+    "results": "6a532f487b47dca6377614a0a6cea4033f46ce9cc6dc1fb26819274cf8ce7ec8",
+    "thumbnails": "31015d1e12c65665b522d37ac69fcbe2901fb7e13e991712865404932e192442",
+    "api": "8a517c7d57d8aa23b1ef3d3b1f21a9172e85d9dc3550cfd47f81bed843180143",
+    "ui": "97c7647830ab16c82f86ce9e4449a526ea616e56d304dc9f3860c5fce0dc9bf5"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

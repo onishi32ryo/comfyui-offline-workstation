@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 198,
+    "group": "custom-nodes",
+    "title": "Brass compass — punchy editorial",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Real-ESRGAN x4plus",
+    "operation": "finish",
+    "inputs": [
+      "v2_result_149.png"
+    ],
+    "from_new": 149,
+    "saturation": 1.23,
+    "contrast": 1.16,
+    "brightness": -0.02,
+    "compare": 197
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "cd08bde6-f203-4e66-9e6f-57d37fe0cbf0",
+  "seconds": 0.617,
+  "files_sha256": {
+    "results": "7c419b2bb0dc6ad7b339111cf7337d1e1c84ea30bba03264133ecf150275ddfb",
+    "thumbnails": "43055ff05ce7e4dae7c8dac9b94da9fb57eab9ae9206fcbdb6f9e0c4b3452748",
+    "api": "101bb3ee4481a518b7a509372d3791e1803494046720d8523c48494c7be4e03b",
+    "ui": "b29d8bd659586d2c94dd0302fee8e8bbd94eef24ff93f61ef87516b2b2866ccc"
+  },
+  "inputs_sha256": {
+    "v2_result_149.png": "a452d22547910059bd198c3068672b7cbaeae947f4b9140a128062d916f9ecf3"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

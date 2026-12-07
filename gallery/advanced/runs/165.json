@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 165,
+    "group": "sdxl-img2img",
+    "title": "Lake under winter fog — denoise 0.25",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "alpine lake in early winter, snow-dusted forest, pale fog and still reflected mountains, editorial travel photography",
+    "inputs": [
+      "v2_source_009.png"
+    ],
+    "original": 9,
+    "seed": 7506,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.25,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "4090e942-104a-4481-a58c-fe9971c355fe",
+  "seconds": 4.246,
+  "files_sha256": {
+    "results": "ca191d5167cb7caaaf3286b90e565cad0870c80d0772a310d02cf950dd95674c",
+    "thumbnails": "f92a3c03fa3a7bb9c43edca254fffbe9c0be44fcbeb41feef6b67a3585aa5f18",
+    "api": "d449efbf4d116cce554dc1431809e65e7ddad6019d503a92adcfbd1a3144b0c4",
+    "ui": "a2c3075aaa526ec8abe2c9b129815d7d5cb57625ca8b26c2aeadcdd43c944e68"
+  },
+  "inputs_sha256": {
+    "v2_source_009.png": "32cde2d13eec7934bde2165959db8d6144ecfe71d0a54721554eab8def7d7717"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,41 @@
+{
+  "case": {
+    "id": 177,
+    "group": "backgrounds",
+    "title": "SDXL inpaint: bottle on pearl studio",
+    "size": [
+      768,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "operation": "inpaint",
+    "prompt": "pearl-gray satin studio background with faint delicate folds and hazy light, background only, no extra objects",
+    "inputs": [
+      "gallery_demo_bottle_mask.png"
+    ],
+    "seed": 7608,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "98be255b-71a7-4a32-a970-d53fb70cbb09",
+  "seconds": 4.234,
+  "files_sha256": {
+    "results": "680950bca45b6b2609c5a0cf0c0432e52b8ad84e9e9c0699b0d0e6a3a8fcd3e8",
+    "thumbnails": "025f120f7c3749ee6d222e4f4c10abe9ca724d6615c59a19ee0f59393601dd4e",
+    "api": "6874ad3f6817dfc1c4a2a0f5a17939df550233ac2d8a5e43072735dfd8e29558",
+    "ui": "3e1d825f76794c1c8163c8cc8efd9d60b5eb6384ee30401770c6f5ae2217bf6f"
+  },
+  "inputs_sha256": {
+    "gallery_demo_bottle_mask.png": "e8c82c8ff79d34a560a120cde0afef22a7ce10cd37384dfe6e63e7cb82fc08d2"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 160,
+  "warnings": []
+}

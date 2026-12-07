@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 138,
+    "group": "sdxl-settings",
+    "title": "Opal pendant — DPM++ 2M, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Luxury macro product photograph of one opal pendant in a silver setting on a folded charcoal fabric, subtle prismatic glints",
+    "seed": 7307,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 137
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "5f125c35-ad22-4495-8bee-c15ee811552b",
+  "seconds": 3.722,
+  "files_sha256": {
+    "results": "c4546daac5905ca9574ebf16c50859c937a64e46802137c3e7324024d086f588",
+    "thumbnails": "f888ea4dfe9745a07f5f80ab6bed03b3a8630db0082a0e3927b1541908ccd55d",
+    "api": "3bba92273a642ba39d748a1bffdc293dfa647a48ef80c5c2e1d4278a36dc8421",
+    "ui": "5317786fc8af31b31cbfcd5a0d8d28c2ffa59c554d30d8bb684fbdb33bdd01d2"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 122,
+    "group": "z-turbo",
+    "title": "Empty plate: Burgundy matte paper",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Burgundy seamless matte studio paper with a subtle light-to-dark falloff from upper left. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7209,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "2deed701-0ace-4198-84e0-f46963157c95",
+  "seconds": 2.129,
+  "files_sha256": {
+    "results": "41fa735ba526c55c83e79aa7678afd48a58e735b8a8eab1f2834b9873dbddb07",
+    "thumbnails": "baf1119984b22b2a2866b1c990f27de25bc9f43e93f51e60ba76073476ade1d2",
+    "api": "8de28ae6830f10976b0816495a4ae738c2b11df3fcf50b235a8c51fd99c62737",
+    "ui": "92473432e9a09cb2480db2d2685167482e058ececc6c17e8120e23f9a5c8d48f"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

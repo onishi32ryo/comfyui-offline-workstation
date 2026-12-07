@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 129,
+    "group": "sdxl-settings",
+    "title": "Greenhouse at blue hour — Euler, normal",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Wide photograph of a Victorian glass greenhouse at blue hour, warm lights inside, cool evening fog outside, symmetrical composition",
+    "seed": 7305,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "892f1832-cdb1-4680-a3d2-888d84477a05",
+  "seconds": 3.655,
+  "files_sha256": {
+    "results": "32e5624bcc276a38eccd49cd8c478cfdf4d91e9346aae004a3dc596ed78192ac",
+    "thumbnails": "342417dc760875717ddbe821d07543d03b0862b9c5daa6905b4719492eb837b2",
+    "api": "b18dea1ba38e03106110b2116c1524a4260547aa23b04bd84459da0f7be40f50",
+    "ui": "a7468653a204214264f9d183bed46cf672fafec86ec2c81a7278d89c2c076f45"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 107,
+    "group": "z-turbo",
+    "title": "Ceramic tea set — 8 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Top-down Japanese tea ceremony still life, small celadon teapot and two cups on natural linen, soft window light, moss green and cream palette",
+    "seed": 7107,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "1c5ade50-4f19-4d77-8c75-2c6f3e48cb1f",
+  "seconds": 2.15,
+  "files_sha256": {
+    "results": "2ea43cbf1e0c8ce263d3bfa115ab30c2fc7d0dc302065c0930c92418b8fd56a8",
+    "thumbnails": "ba6b6806c55cf741bc5385d016571932ca68a77136199d743b684b9ee0d5a1dd",
+    "api": "308f6bdf7241d096675277f5ba709e40e0bb02994c5714eb20bad33faae5bfb1",
+    "ui": "bd4049ead664f7fa2af01fd549e65f96d1d2d18edba9f847bc6d92e69ad4d650"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

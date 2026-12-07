@@ -1,0 +1,41 @@
+{
+  "case": {
+    "id": 178,
+    "group": "backgrounds",
+    "title": "SDXL inpaint: bottle on ochre plaster",
+    "size": [
+      768,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "operation": "inpaint",
+    "prompt": "warm muted ochre plaster texture, restrained lighting from upper left, background only, no extra objects",
+    "inputs": [
+      "gallery_demo_bottle_mask.png"
+    ],
+    "seed": 7609,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "7f33d8ce-6f55-465e-ab2b-ba4a00ed3e3c",
+  "seconds": 4.179,
+  "files_sha256": {
+    "results": "e3b653a822e20b9e2ba20a91de41d14a93ce9f72a95f6f354f91ece4a8b585dd",
+    "thumbnails": "f725ae0000628dc3cc1dc55edf819c1aa03347d9c5ba0c258271f03403343eb2",
+    "api": "650cd824e3d6584b6f500ae7f4bf5445cce5b2cd7ff66375c89872cb7ebe76d3",
+    "ui": "71b3e29dc2fd3fe9ff0bf6b1661ba976c13e0e837eb3b28381787c7e98e59fbc"
+  },
+  "inputs_sha256": {
+    "gallery_demo_bottle_mask.png": "e8c82c8ff79d34a560a120cde0afef22a7ce10cd37384dfe6e63e7cb82fc08d2"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 160,
+  "warnings": []
+}

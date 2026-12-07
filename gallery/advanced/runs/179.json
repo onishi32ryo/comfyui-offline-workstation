@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": 179,
+    "group": "backgrounds",
+    "title": "Composite: watch on obsidian slate",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "composite",
+    "plate": 117,
+    "inputs": [
+      "gallery_demo_watch_mask.png",
+      "v2_plate_117.png"
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "07ee8f9a-9a3e-45ae-89ea-996bfad3c88b",
+  "seconds": 1.123,
+  "files_sha256": {
+    "results": "17ae5ab3feb7603fd7af13e2a38de9979c3edd10d75695802193a95d36d1d5d2",
+    "thumbnails": "a1a1017dab3c0f3ea058abea884a8471344e8ecd0d2dcd5f86da4f63f1d8ea6a",
+    "api": "ae4ae7b70433aa882f260a547ac1cd020e9a7ab134caa9024c78ae40cedfb77e",
+    "ui": "f3cb80b164e6f31b05ac5f579695654a9dbd47aaee50e8908c40626df6052255"
+  },
+  "inputs_sha256": {
+    "gallery_demo_watch_mask.png": "f46e04741f07465b9ad8aa3a21e8a2e0004aed22f846b140a0bc73257a809109",
+    "v2_plate_117.png": "b922846342638bc1c4a461219cb2d7994fdc8832bab0190dd086b9198ba7b8c7"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 160,
+  "warnings": []
+}

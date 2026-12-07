@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 193,
+    "group": "custom-nodes",
+    "title": "Panda — natural matte",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": null,
+    "operation": "finish",
+    "inputs": [
+      "v2_result_101.png"
+    ],
+    "from_new": 101,
+    "saturation": 0.78,
+    "contrast": 0.93,
+    "brightness": 0.02,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "c11fe23c-f929-4f9d-9542-94ff4dea3516",
+  "seconds": 0.609,
+  "files_sha256": {
+    "results": "a13a1dd01597b3cf7b248fd2d7856cedc75db8ec9ad5a866cb4d4505adaa743c",
+    "thumbnails": "4d8d0056e4f9007fa882e1ae1ec2aa2eea04747b276caa6f629d1bd3e1387228",
+    "api": "93127d19b704e941e0486cb340dcd60f5f4c75460249e568de5c8bab68a7d5e4",
+    "ui": "cbf310df6b6eaf723910d51b09465dd139963c9d2595250e8d81f687654f7627"
+  },
+  "inputs_sha256": {
+    "v2_result_101.png": "965e032d65761360a407f35727647be1297a368c0b2545412f54bc0cb1096b4e"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

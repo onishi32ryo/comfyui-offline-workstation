@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 127,
+    "group": "sdxl-settings",
+    "title": "Frost on fern — DPM++ 2M, Karras",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Macro botanical photo of frost crystals along a curling green fern frond, cool morning light, deep forest green background",
+    "seed": 7304,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 126
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "1c773bc2-16ed-4559-9bb5-f8b488e53fce",
+  "seconds": 3.188,
+  "files_sha256": {
+    "results": "5c2f455e46f043bb95953accdc9be44a4246553220598083b52b63b442f4e9f1",
+    "thumbnails": "ce3670670079ec4b92270d64a6ed24809b722b440f27067392552cb91b6041ec",
+    "api": "0e1b37365d5f20fe5cbc7d97afdace0e2f431beae079a48c73a00822c494c7bb",
+    "ui": "3a163a9206ef395d2c1e3fc443290cbf3d266b1abbc1b329d90f8e2ad17156cc"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

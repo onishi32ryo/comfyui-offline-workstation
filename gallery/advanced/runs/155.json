@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 155,
+    "group": "sd15-guidance",
+    "title": "Lemon tart — CFG 5",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "overhead food photograph of a slice of lemon tart on white ceramic, pale blue linen",
+    "seed": 7407,
+    "steps": 20,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "e5b2286c-6e5b-416e-a35d-c3270e9b43a7",
+  "seconds": 1.592,
+  "files_sha256": {
+    "results": "a6d5dcf1ead9f4ae00e2fc0a48872eaa86a5cee9890804de6f1c0988547892ea",
+    "thumbnails": "4cfa4d6bbab92176619efb89610529d65a5679f3e57538ecf3e5f1e3d2030318",
+    "api": "ca88e4016341b19ed9e1c8eb81dd62d38bf63932d91cab6360a39408d50237e3",
+    "ui": "50ae54ee5f98ea420321008cc4cb4100dd67f117e6e3e80a7896270bf9c87237"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

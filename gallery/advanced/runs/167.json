@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 167,
+    "group": "sdxl-img2img",
+    "title": "Ramen as woodblock — denoise 0.25",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "bowl of ramen with scallions, bold Japanese-inspired woodblock illustration, ink outlines, cream paper, no text",
+    "inputs": [
+      "v2_source_013.png"
+    ],
+    "original": 13,
+    "seed": 7507,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.25,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "4e2c40d6-56af-48d4-95ea-c3b3072911ca",
+  "seconds": 4.395,
+  "files_sha256": {
+    "results": "984bc3a463d57cc66491ee2e1714cade72e1b74c70f60de058abd018c918a785",
+    "thumbnails": "e70f359216b7e7a896d954ea3fb6172a688ae2a9b9d14ab5c2f5d7e4922ef0ab",
+    "api": "f5b139cdd54b709bc7ca6ddb980d978e1f9234a2f6d1ecdfcbdabe377bfe886a",
+    "ui": "7cec7d491aad89fbce3ac39b08ca46403dd4b795b5cfbabc98e7a31bd3c6c060"
+  },
+  "inputs_sha256": {
+    "v2_source_013.png": "e4cfc71775e4b83ec0f4a3c250d7c4b660946c3a7627fcd4d52501bfd80c4936"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

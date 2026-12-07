@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 124,
+    "group": "z-turbo",
+    "title": "Empty plate: Smoky violet plaster",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Smoky violet plaster with fine texture, soft upper-left daylight and subtle tonal falloff. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7211,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "b1ccee8c-f1fd-4fbe-bdf5-983dcf8e026e",
+  "seconds": 2.154,
+  "files_sha256": {
+    "results": "e1c7019b07ccffcc2097ab162b328148586aed07d84b42f1009ea092ebd8769a",
+    "thumbnails": "4a3f6dd047ed4864fe4ac0c6f3aa17c2cedebf53c4b8e690a5a77fec26a8a38c",
+    "api": "fbf4af51b0ef6845291a37086b22caca78372245311e32950bb015ac007d538d",
+    "ui": "b164f72c56056cbddd81ace0dc65c11aa9bbae1eb63aa58a4d8d1d0258b21ab3"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

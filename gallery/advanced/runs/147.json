@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 147,
+    "group": "sdxl-settings",
+    "title": "Desert salt flat — DPM++ 2M, Karras",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "A winding path through an expansive salt flat at sunrise, lavender and copper clouds, distant mesas, very wide landscape framing",
+    "seed": 7309,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 146
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "aa2fd8f7-e350-4575-94b1-bd45977de4b6",
+  "seconds": 3.184,
+  "files_sha256": {
+    "results": "7518cea1d7aa3f2827df0c6dee829f68259bc0e9e5892d2157d79ea47b6ad520",
+    "thumbnails": "8021106fa4d3b629450e06b669449c05615564d96bc87023ee7bbd36aac2c506",
+    "api": "d02baa26d6391b0964a720ea8ad35bf4fdac66523e374addb4b1463a876cb28c",
+    "ui": "a5dfb694b49e96cd3f22cdcae7261feec181aaa9dce468a7c698718a694f0d2c"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

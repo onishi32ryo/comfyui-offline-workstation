@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 141,
+    "group": "sdxl-settings",
+    "title": "Autumn bookshop — Euler, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Architectural photograph of a small bookshop interior in autumn, a reading chair by a rain-streaked window, warm lamp glow",
+    "seed": 7308,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "5566879f-c63b-40df-9f70-26583363892a",
+  "seconds": 3.711,
+  "files_sha256": {
+    "results": "e7301498d63e664491ac17d2d056b0dc0ee0710261acaeb6171beeb75d19b3a5",
+    "thumbnails": "61b0d90a402d75dcf5ced14da1e9263fcb3ff15cbf293da5ff7d180cb91aabf7",
+    "api": "9b54f0277262f1248604d3e1977e8367471d3863a622927e050d65b19ebfad39",
+    "ui": "9feb0e6de7525fd15541391ac56f5605d9677c96b6e40223b48104d594ca13b4"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

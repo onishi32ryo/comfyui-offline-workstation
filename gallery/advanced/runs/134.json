@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 134,
+    "group": "sdxl-settings",
+    "title": "Ink-and-gouache orca — DPM++ 2M, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "A single orca surfacing beside an iceberg, editorial gouache and ink illustration, textured pale blue paper, strong shapes, no lettering",
+    "seed": 7306,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 133
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "87926029-13cc-40ac-8207-71741c983368",
+  "seconds": 3.694,
+  "files_sha256": {
+    "results": "171009cac8be99cee4bab3a8241e59e915fcbfbcc44932a9501ca05e471097a0",
+    "thumbnails": "819f60ffd8ce4616a3586ff84bef4cf5f2361ae34004a387044782c57566c426",
+    "api": "1c600396f88f83d3a2fd7626319d1695d05bf74cb38ac9d4aa4b39772345494e",
+    "ui": "2cef3bb89e2748b50a6e77ae4cb82dff046dde2790794e0469e1979bd289fdd0"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

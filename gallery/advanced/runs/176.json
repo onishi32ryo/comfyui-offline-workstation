@@ -1,0 +1,41 @@
+{
+  "case": {
+    "id": 176,
+    "group": "backgrounds",
+    "title": "SDXL inpaint: mug on sage limestone",
+    "size": [
+      768,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "operation": "inpaint",
+    "prompt": "soft sage-green limestone tabletop with tiny pores, upper-left daylight, background only, no extra objects",
+    "inputs": [
+      "gallery_demo_mug_mask.png"
+    ],
+    "seed": 7607,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "dc3daef0-ed0c-4d6b-a136-2b3b3e075b0e",
+  "seconds": 3.946,
+  "files_sha256": {
+    "results": "0837ea02be9d2c9de80a0b4ceefc9c42945f746e3407a48f2c87705784db93cd",
+    "thumbnails": "0ffa054fa256db508f5d580ed769eee688f8cb9d79293fd2a922a8f61f5d0b20",
+    "api": "02d6f3f64d462cf45561031c884901bc2f3837bac59edc425299a81584411e71",
+    "ui": "971c59f75a2d020447fc10a97f1e889391e136cb3e0c96f8b3333966068d3f19"
+  },
+  "inputs_sha256": {
+    "gallery_demo_mug_mask.png": "400f35cbaffaca1aef445d62762ea25055c0208d98a7e1e4468b918615437a64"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 147,
+  "warnings": []
+}

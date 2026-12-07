@@ -1,0 +1,62 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "v2_result_149.png"
+    }
+  },
+  "2": {
+    "class_type": "UpscaleModelLoader",
+    "inputs": {
+      "model_name": "RealESRGAN_x4plus.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "ImageUpscaleWithModel",
+    "inputs": {
+      "upscale_model": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "3",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1024,
+      "height": 1024,
+      "crop": "disabled"
+    }
+  },
+  "5": {
+    "class_type": "AIStudioGalleryColorFinish",
+    "inputs": {
+      "image": [
+        "4",
+        0
+      ],
+      "saturation": 0.78,
+      "contrast": 0.93,
+      "brightness": 0.02
+    }
+  },
+  "6": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "5",
+        0
+      ],
+      "filename_prefix": "gallery_197"
+    }
+  }
+}

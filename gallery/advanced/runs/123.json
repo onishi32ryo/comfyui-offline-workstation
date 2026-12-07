@@ -1,0 +1,35 @@
+{
+  "case": {
+    "id": 123,
+    "group": "z-turbo",
+    "title": "Empty plate: Midnight linen",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Empty flat-lay product photography background, full-frame overhead view. Midnight blue fine-weave linen stretched flat, upper-left diffuse light and subtle shadow. Continuous unbroken surface with clean negative space. No objects, no lettering, no horizon.",
+    "seed": 7210,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "b4184700-000f-4f21-bfe3-02af9734f2f8",
+  "seconds": 2.15,
+  "files_sha256": {
+    "results": "af0750a323332063d53a434fc0377a6c75944d43eb7be1eb1cf033b2a342d0b4",
+    "thumbnails": "97d0e4ed73f277bdad49c24a3d9a56cdfc2ab95b7b3a7cf43edca18ec712f61d",
+    "api": "a6831b2d28db0131910acbd4a273374a414f91e0c2b2a66d59c9786adcb27f97",
+    "ui": "1cab80ef96d6b650c527857491d8d738aae14e7d9b5a22e1cceca6599515a5cf"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

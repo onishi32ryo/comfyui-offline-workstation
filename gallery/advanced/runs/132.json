@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 132,
+    "group": "sdxl-settings",
+    "title": "Greenhouse at blue hour — DPM++ 2M, Karras, 32 steps",
+    "size": [
+      1152,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Wide photograph of a Victorian glass greenhouse at blue hour, warm lights inside, cool evening fog outside, symmetrical composition",
+    "seed": 7305,
+    "steps": 32,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 131
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "d23c9d09-6739-4a8e-ad7e-97ab6686a272",
+  "seconds": 4.697,
+  "files_sha256": {
+    "results": "53b3b76f215b40f4518e7621ff467cfec31d9913624527991b91994e7f4d79d0",
+    "thumbnails": "5a23a79c0f3500158990f321ed9a47ab1e1f39b8bd85d02b0117ef5d701d9f5a",
+    "api": "cdb9c6c08d0f85d4a64db4fa44af40e574360dba049369c4ad1ce614f61d014d",
+    "ui": "5ebc10bb84b9c7daf37ed6927f98fa193e2c866414adf12eb1aa841743046e85"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

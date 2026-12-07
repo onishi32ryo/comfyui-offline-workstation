@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 140,
+    "group": "sdxl-settings",
+    "title": "Opal pendant — DPM++ 2M, Karras, 32 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Luxury macro product photograph of one opal pendant in a silver setting on a folded charcoal fabric, subtle prismatic glints",
+    "seed": 7307,
+    "steps": 32,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0,
+    "compare": 139
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "4c32ac32-9afc-4c7c-a1d8-56f1fafc28e8",
+  "seconds": 5.321,
+  "files_sha256": {
+    "results": "a5b6f92e617d25b1d920617de95b681d993c5dbcad3a8e8b4c88c8e42ed2632b",
+    "thumbnails": "6a02895beddbf6c2736d5469ce806be85265b1af9dc9165be299645c83b53282",
+    "api": "415da8498859d2e4e904f72e1394d19d8e70f766e51d38e1625ef9cd480a4dfd",
+    "ui": "fd9ef264a9da5d55e16bc7be52b5ed624140439e8bc5633b0bab5cb3bd585f72"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 137,
+    "group": "sdxl-settings",
+    "title": "Opal pendant — Euler, normal",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "Luxury macro product photograph of one opal pendant in a silver setting on a folded charcoal fabric, subtle prismatic glints",
+    "seed": 7307,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "c34b4de8-3885-4272-892d-9ada82511e06",
+  "seconds": 3.475,
+  "files_sha256": {
+    "results": "d4ef894bfd895c29f17888a9f29ff572325b9f3ca4a13f01d64fd414828668c3",
+    "thumbnails": "b31beee3f250b7d097e155bc68c01188dd9064e59d807d30f17cbd2876ae36fd",
+    "api": "1772cc172e72f99d0c811fcabe591d885dc6918ebd950775d94e681da4d344df",
+    "ui": "595af3b6423a65ba5e1930eff3e1e8ec10097cea8ef59d72e29ea3db05bcc952"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

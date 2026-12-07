@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": 183,
+    "group": "backgrounds",
+    "title": "Composite: bottle on warm limestone",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "composite",
+    "plate": 121,
+    "inputs": [
+      "gallery_demo_bottle_mask.png",
+      "v2_plate_121.png"
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "0eabfa82-5cfb-4513-9411-6d04fcd4b96d",
+  "seconds": 0.566,
+  "files_sha256": {
+    "results": "c7db85164ab91cad705bc0f594424845f96d48378b8ffeb3198643e41478fe7f",
+    "thumbnails": "b13493e6d3f3a6272cdb4fe4c3b8d4cde553e64675f61b79efdaad2f1a376fca",
+    "api": "c2c4bcf83dc75dd766b4336f2792a9cf3fa93ab082f5eba5a91da033947910a5",
+    "ui": "c6f0fd576515e2831feb7d1db49f7b27e9787f6a03ed066c78fe9ca47d9e5ed9"
+  },
+  "inputs_sha256": {
+    "gallery_demo_bottle_mask.png": "e8c82c8ff79d34a560a120cde0afef22a7ce10cd37384dfe6e63e7cb82fc08d2",
+    "v2_plate_121.png": "663df84535e16678bf3302d4d546ca2e355ff7392d3b02653e8a8804ac1a0e94"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 82,
+  "warnings": []
+}

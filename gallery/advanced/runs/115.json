@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 115,
+    "group": "z-turbo",
+    "title": "Watch on alpine stone — 8 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Macro editorial photograph of one unbranded brushed steel analog wristwatch with a simple black dial on gray alpine stone, soft diagonal light, restrained jewelry styling",
+    "seed": 7111,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "028d8638-cbc1-4289-a814-99d1bad97f37",
+  "seconds": 2.136,
+  "files_sha256": {
+    "results": "4315be7efe925d7f97ada53cfafaeb3b7c92283a86ffb3e5a307e66c7f01fa76",
+    "thumbnails": "94f596911fdbfce912572f0ab741f43d1dee21cbed75390ed2102d61f1cf3173",
+    "api": "8ad32d1b63bfbd1077f6943e33a767af99a529daa0fa216db31c1d1d0029ecb0",
+    "ui": "218824953962ddb1006a4a9562fd9155ca5cb563b09ceba8412797c693869de6"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

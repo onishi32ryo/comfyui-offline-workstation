@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 111,
+    "group": "z-turbo",
+    "title": "Blue hour tram — 8 steps",
+    "size": [
+      1216,
+      832
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "European city tram turning through a rainy cobbled street at blue hour, warm interior lights and restrained reflections, cinematic wide view, no prominent signage",
+    "seed": 7109,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "053d16e1-d504-4221-ac95-c9e639e0f8b1",
+  "seconds": 2.147,
+  "files_sha256": {
+    "results": "e00465e42b4f150a9dabf643427f80b6412768bbf2ea89a550bc03fa52490ca9",
+    "thumbnails": "181d195ab482d55dd03707d2819105d808a7c11f6c7556b9e96d23a0def413de",
+    "api": "894a3e4ed81cf0f3d74960bd6531e97041b7718e9d5c3bb9a0b98978a0dfeb8c",
+    "ui": "4d1cbd52c7a1e0228a32bdbaab3c8062c23189532a409cada869339655e2105a"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

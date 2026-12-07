@@ -1,0 +1,39 @@
+{
+  "case": {
+    "id": 195,
+    "group": "custom-nodes",
+    "title": "Celadon tea set — natural matte",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": null,
+    "operation": "finish",
+    "inputs": [
+      "v2_result_107.png"
+    ],
+    "from_new": 107,
+    "saturation": 0.78,
+    "contrast": 0.93,
+    "brightness": 0.02,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "6fd56d05-6f2e-4619-9502-652b36d322df",
+  "seconds": 0.607,
+  "files_sha256": {
+    "results": "cd9de0a4eb6bf6e12ec67fe895e83d49d05a6987fc7fabbe1457285ef4d41371",
+    "thumbnails": "01c5c10d8a304aec6952677d729ede66ebcc070926c2511dfd9e54d7df1cdf0d",
+    "api": "f5bef7322d034bcfa9e315cbcf7079faf305779cfb19ccce56f101e1c1a3fec8",
+    "ui": "eb8c4434aa150f102f2987b381b69d3c2a02d02afd22aeaa189eb7509503f06b"
+  },
+  "inputs_sha256": {
+    "v2_result_107.png": "ad3c9e161e98e4feea9410b7c6d18c979255d4843063809792549aba8879f144"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

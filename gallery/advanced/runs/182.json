@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": 182,
+    "group": "backgrounds",
+    "title": "Composite: mug on pale eucalyptus",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "composite",
+    "plate": 120,
+    "inputs": [
+      "gallery_demo_mug_mask.png",
+      "v2_plate_120.png"
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "61155d35-1df0-4a70-87ef-a756751bb4e2",
+  "seconds": 0.59,
+  "files_sha256": {
+    "results": "eeb39f98861ed5d39ce33376cf5a97448055123796051c2f31d6dcb76a7a1c80",
+    "thumbnails": "8e830cd5a7d8d9a7a76c771fc1d7f36681e3f3172b0e42ac54e13e2b329e66f4",
+    "api": "e6c12d61351b394b9b1267b6745d364c05c4f7390c0b72417af7f449448071cd",
+    "ui": "0a2d5d01e5253941a17feeae2524069c63fb3d28ccaa092b65ceaf6a104de090"
+  },
+  "inputs_sha256": {
+    "gallery_demo_mug_mask.png": "400f35cbaffaca1aef445d62762ea25055c0208d98a7e1e4468b918615437a64",
+    "v2_plate_120.png": "cb79b66b057e25361a957ffe9be17dda39eeff0fc81c1da17e40ba9b7777516f"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 67,
+  "warnings": []
+}

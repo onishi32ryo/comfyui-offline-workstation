@@ -1,0 +1,42 @@
+{
+  "case": {
+    "id": 163,
+    "group": "sdxl-img2img",
+    "title": "Studio in twilight — denoise 0.25",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "SDXL Base 1.0",
+    "prompt": "modern minimalist creative studio at twilight, soft amber wall lights and cool blue windows, architectural photograph",
+    "inputs": [
+      "v2_source_007.png"
+    ],
+    "original": 7,
+    "seed": 7505,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 0.25,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "5cd2a6a3-b306-42bc-8357-74c69c73f20a",
+  "seconds": 4.148,
+  "files_sha256": {
+    "results": "aaf0b606ff35fa912e7e1442a596cb570b679fff6be1056b86247d4e13f48a6b",
+    "thumbnails": "d6922a0e3c79b7cc5d10e4d4a29f4c34cd9cadeffae63746887959f9acb56981",
+    "api": "13e51445c6c82363b801a3cb99c737632f07c6d7f649105bea814aeba05dfcf9",
+    "ui": "6e7475138a6dbba333c6ca3c118368a49eac404ec68cd8666ef3a143e0bda4c6"
+  },
+  "inputs_sha256": {
+    "v2_source_007.png": "62e0d13ddbf512e5e71c677440626668f495d06ecfad0f02d163dc844e40280f"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

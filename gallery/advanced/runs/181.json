@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": 181,
+    "group": "backgrounds",
+    "title": "Composite: mug on cream terrazzo",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "composite",
+    "plate": 119,
+    "inputs": [
+      "gallery_demo_mug_mask.png",
+      "v2_plate_119.png"
+    ]
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "aa3deb2c-9b5b-43fb-aab2-a29e53fe16cb",
+  "seconds": 0.613,
+  "files_sha256": {
+    "results": "885da830dd650dbc4d8e8b07bdfa8653fdb88d8566e1bd64f7c7d42648a24348",
+    "thumbnails": "58674406fdf193e40a0a22447d221621657cccdbcbe808d76ce2b437952f36d9",
+    "api": "19ff7c1ba878c94e14f1faccfd49e3b5e097685d97806ebc949207bef5d1d1f0",
+    "ui": "5dd142eeb09cd2b03d7e7b1c20b388647c0de9415b67c401cbdca4f67a553d11"
+  },
+  "inputs_sha256": {
+    "gallery_demo_mug_mask.png": "400f35cbaffaca1aef445d62762ea25055c0208d98a7e1e4468b918615437a64",
+    "v2_plate_119.png": "136213066400ee7dedecd100e1c0ee007f2e78949e762453836edead7b53656d"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 94,
+  "warnings": []
+}

@@ -1,0 +1,41 @@
+{
+  "case": {
+    "id": 174,
+    "group": "backgrounds",
+    "title": "SDXL inpaint: watch on amber wood",
+    "size": [
+      768,
+      768
+    ],
+    "model": "SDXL Base 1.0",
+    "operation": "inpaint",
+    "prompt": "warm oiled cherry wood tabletop, fine horizontal grain, soft upper-left light, background only, no extra objects",
+    "inputs": [
+      "gallery_demo_watch_mask.png"
+    ],
+    "seed": 7605,
+    "steps": 24,
+    "cfg": 6.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "denoise": 1.0
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "845755e4-59e9-4590-ba5d-a9df8d6cd2f7",
+  "seconds": 3.724,
+  "files_sha256": {
+    "results": "b5992e9a6f54b65665c9a3cf47685e6f3675050e82cb382ec74445581fbd40f3",
+    "thumbnails": "3a9429a5c85d2200e1ffba70f7a9224cf79c9b3fc2ec922579cedad6153c80bb",
+    "api": "48de0ddca8e504032b0d305dfdb1934c1a8eb11e9cb3601ab1de65aa68924bb7",
+    "ui": "e12ef915f6b3c2e698a89646ac857afbdbe83dd2d36e4ec80b720decc5beb982"
+  },
+  "inputs_sha256": {
+    "gallery_demo_watch_mask.png": "f46e04741f07465b9ad8aa3a21e8a2e0004aed22f846b140a0bc73257a809109"
+  },
+  "protected_pixels_max_channel_delta": 0,
+  "edited_pixels_max_channel_delta": 160,
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 154,
+    "group": "sd15-guidance",
+    "title": "Snowy owl study — CFG 8",
+    "size": [
+      512,
+      512
+    ],
+    "model": "SD 1.5",
+    "prompt": "a single snowy owl perched on a weathered post, snow field background, wildlife photograph",
+    "seed": 7406,
+    "steps": 20,
+    "cfg": 8.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "denoise": 1.0,
+    "compare": 153
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "53210f87-0c5a-4d04-9d9c-9639c0a25c89",
+  "seconds": 1.587,
+  "files_sha256": {
+    "results": "f52ddfb6f91100df4a0f6a433a6ac639bbd2011d7288f795feaf897c4948a10b",
+    "thumbnails": "82e8b9cba0e8d49981e36d7dfd615aaefdd2c199703477305eab5b1a23b08935",
+    "api": "1e8d4ba39c0278e1646e7df4cee1fcc1a1838f57a9a81ae158b66a0641b03dfb",
+    "ui": "f9d9f0c8a8cca62870d2e639ae190518d7cdc01db1a373c8a56d89dc3433e65e"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

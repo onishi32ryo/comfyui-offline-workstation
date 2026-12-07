@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 104,
+    "group": "z-turbo",
+    "title": "Glass perfume on ice — 12 steps",
+    "size": [
+      832,
+      1216
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Editorial macro photo of a single unbranded faceted glass perfume bottle with pale amber liquid on a rough block of translucent ice, cool blue edge lighting, dark navy backdrop, no lettering",
+    "seed": 7105,
+    "steps": 12,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": 103
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "1986005f-8392-45ca-9b35-23c46cab9fb7",
+  "seconds": 2.664,
+  "files_sha256": {
+    "results": "a761d0db3332972c7d5aef077a3ff781058ff903ff4244914085bc637c1fdf7b",
+    "thumbnails": "22e03d468945b1e85b3d6f659d6b8a98ac49efcc48db53331f8364a5f3d093c9",
+    "api": "8133c7b783d266884ca4efd8ec948fa3222e69e8027a2c1336217cad9da19ba2",
+    "ui": "f94b96972d000ecd483258732311ac68b6a1171926941cb979479a5a2af5051d"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

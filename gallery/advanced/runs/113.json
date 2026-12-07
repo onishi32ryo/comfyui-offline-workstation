@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 113,
+    "group": "z-turbo",
+    "title": "Folded paper koi — 8 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Top-down editorial still life of two orange folded paper koi on layered blue paper with simple ripple shapes, visible paper fiber, crisp edges, no text",
+    "seed": 7110,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": null
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "35a0b8c6-6e25-4e81-838e-588b298a58f4",
+  "seconds": 2.176,
+  "files_sha256": {
+    "results": "b72ea2d9b6f8459bb0b171f3ff93fd82aa9c17505ba3b2d630a233ed3cc0e047",
+    "thumbnails": "8a3582465ea810a352cebad1f839d1c10494f904972a37c5ceaf12b8e175196b",
+    "api": "c027e03916b4afd80d72a6c49c2c0c959c681fa86947c28de01d995ef38dd05d",
+    "ui": "85badc1b8e83dfe2650da8a22cb50c64668f8b9a3d627a70c5be432ec1ed5621"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

@@ -1,0 +1,31 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "v2_result_101.png"
+    }
+  },
+  "2": {
+    "class_type": "AIStudioGalleryFitImage",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "width": 768,
+      "height": 1024,
+      "mode": "contain",
+      "pad": 0.12
+    }
+  },
+  "3": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "gallery_185"
+    }
+  }
+}

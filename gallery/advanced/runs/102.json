@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 102,
+    "group": "z-turbo",
+    "title": "Panda in the mist — 12 steps",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Wildlife photograph of one giant panda sitting upright on a mossy rock, both front paws resting naturally, misty bamboo forest, soft morning light, clear silhouette and sharp eyes",
+    "seed": 7104,
+    "steps": 12,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": 101
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "18650257-782f-45fe-860c-9de4a416f092",
+  "seconds": 2.686,
+  "files_sha256": {
+    "results": "a0f7c3f45db1366278e270492baf03052954974c84e309fffd3a14b1b1f29091",
+    "thumbnails": "cfa1b78bffd6e22fd06e12516aeca30162384de2e7da557a2ac7522d97d3e059",
+    "api": "d57087c981d4557c3456448a34c8d71cae21ee8e6f6004fef561349821b4a72d",
+    "ui": "efbb9d41e59b00962c70ff59b1d75726c33259038d13f9fe11fb605b9801e70c"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

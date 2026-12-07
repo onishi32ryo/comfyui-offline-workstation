@@ -1,0 +1,38 @@
+{
+  "case": {
+    "id": 188,
+    "group": "custom-nodes",
+    "title": "Lighthouse to square — cover",
+    "size": [
+      768,
+      768
+    ],
+    "model": null,
+    "operation": "fit",
+    "inputs": [
+      "v2_result_105.png"
+    ],
+    "from_new": 105,
+    "mode": "cover",
+    "pad": 0.12,
+    "compare": 187
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "c8c67029-8ff2-4da3-b8d5-7c0651fa65c2",
+  "seconds": 0.594,
+  "files_sha256": {
+    "results": "cf19e2202e2883caeef378654391b528e4f2994f5e0c7ea803896b2341f098d2",
+    "thumbnails": "683c343454d8f12e47e9d94d5c4065e9a9411c2fbcc3a02e26e06481c601d065",
+    "api": "2df44c9228611f4f45c3705c510722fb1142d240aa529453aca21a4577923ec2",
+    "ui": "1a4edaf73a403ee1e8f8564dac01ebe118ccb214d5f2c3f1ff3dcc585e73cd42"
+  },
+  "inputs_sha256": {
+    "v2_result_105.png": "a2bbbe7abdee7545f2e5199ccaff49763520396ce1c49602f72bf57b4306d360"
+  },
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}

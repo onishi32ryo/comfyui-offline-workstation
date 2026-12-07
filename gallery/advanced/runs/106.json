@@ -1,0 +1,36 @@
+{
+  "case": {
+    "id": 106,
+    "group": "z-turbo",
+    "title": "Storm over a lighthouse — 12 steps",
+    "size": [
+      1216,
+      832
+    ],
+    "model": "Z-Image Turbo BF16",
+    "prompt": "Wide coastal photograph of a solitary lighthouse on a rocky headland before a rainstorm, moving clouds, gray-blue sea, soft opening in the sky, realistic waves",
+    "seed": 7106,
+    "steps": 12,
+    "cfg": 1.0,
+    "sampler": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "compare": 105
+  },
+  "status": "passed",
+  "device": "cuda:0 NVIDIA RTX PRO 6000 Blackwell Server Edition : cudaMallocAsync",
+  "comfyui": "0.47.0",
+  "offline": true,
+  "prompt_id": "491fad7f-e346-4139-b114-71ef883372b9",
+  "seconds": 2.676,
+  "files_sha256": {
+    "results": "d3dbdde61537a9cc8d517cbe8a6d88debf82f846fc6298eb0987e11d6e0e6fb1",
+    "thumbnails": "1641c55740eefecd396f4b6a25f8c3c2c9ee0ab57362d7adaca0f354db143bb6",
+    "api": "e372192db688113387e3cbf1ab6e46c542dc59637cbf4b65f46d995b8f4b922a",
+    "ui": "49dfd71d8b8745e53b74e889e10c76086f10853a24ff52b06ae1b557595364f6"
+  },
+  "inputs_sha256": {},
+  "protected_pixels_max_channel_delta": null,
+  "edited_pixels_max_channel_delta": null,
+  "warnings": []
+}
